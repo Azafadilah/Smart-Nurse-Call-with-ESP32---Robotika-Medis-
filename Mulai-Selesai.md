@@ -16,4 +16,21 @@ source install/setup.bash
 ros2 run nurse_call monitor
 ```
 
-Buka terminal kedua untuk Publisher sesuai [panduan penggunaan](docs/user_guide.md). Buka http://127.0.0.1:8765/ pada laptop ROS 2 untuk data langsung.
+## 3. Akses Dashboard Monitoring
+
+### Dashboard Simulasi Online
+
+Dashboard simulasi dapat diakses melalui GitHub Pages
+tanpa memerlukan instalasi ROS 2 maupun ESP32.
+
+[🌐 Buka Dashboard Smart Nurse Call](https://azafadilah.github.io/Robotika-Medis---Smart-Nurse-Call-System/Demo-NurseCall.html)
+
+### Dashboard ROS 2
+
+Dashboard monitoring berbasis ROS 2 dapat diakses setelah
+menjalankan node Subscriber pada terminal Ubuntu.
+
+[🖥️ Buka Dashboard ROS 2](http://127.0.0.1:8765/)
+
+Pastikan node Subscriber tetap berjalan selama proses
+monitoring berlangsung.
