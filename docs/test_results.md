@@ -35,9 +35,9 @@ Pengujian dilakukan melalui Microsoft Edge dan server HTTP lokal Smart Nurse Cal
 | Skenario | Hasil yang diamati | Bukti |
 |---|---|---|
 | Diam 5 detik | Pesan tanda aktif SIM tidak menambah panggilan. Tampilan tetap 0 dari 0. | [01](../images/01-diam.png) |
-| Input 1,2 detik | Panggilan #1 masuk kategori biasa. | [02](../images/02-biasa.png) |
-| Input 3,7 detik | Panggilan #2 masuk kategori butuh bantuan. | [03](../images/03-bantuan.png) |
-| Input 6,4 detik | Panggilan #3 masuk kategori darurat. | [04](../images/04-darurat.png) |
+| Input 1 detik | Panggilan #1 masuk kategori biasa. | [02](../images/02-biasa.png) |
+| Input 3 detik | Panggilan #2 masuk kategori butuh bantuan. | [03](../images/03-bantuan.png) |
+| Input 6 detik | Panggilan #3 masuk kategori darurat. | [04](../images/04-darurat.png) |
 | Tiga panggilan menunggu | Nomor 3 ditampilkan lebih dahulu meskipun masuk terakhir. | [04](../images/04-darurat.png) |
 | Dua panggilan setara | Nomor 2 dan 4 sama-sama berdurasi 3,7 detik. Nomor 2 didahulukan. | [07](../images/07-setara.png) |
 | Terima lalu selesaikan | Nomor 3 berstatus Diterima, kemudian Selesai. Jumlah aktif turun dari 3 ke 2 dan ketiga baris riwayat tetap ada. | [05](../images/05-terima.png) dan [06](../images/06-selesai.png) |
