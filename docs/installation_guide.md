@@ -98,6 +98,3 @@ tree src/nurse_call -I '__pycache__|*.egg-info'
 ```
 
 Harapkan lima uji lulus dan executable nurse_call input_node serta nurse_call monitor. Simpan screenshot perintah tree dan seluruh hasil sebagai images/tree.png. Setelah mengubah kode, ulangi build, source dan jalankan ulang node.
-
-
-[Lanjut ke cara menjalankan](user_guide.md)
