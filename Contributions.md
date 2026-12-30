@@ -1,6 +1,6 @@
 # Kontribusi Anggota Kelompok
 
-[⬅️ Kembali ke Halaman Utama](README.md)
+[Kembali ke Halaman Utama](README.md)
 
 ## 1. Pembagian Tugas Kelompok
 
