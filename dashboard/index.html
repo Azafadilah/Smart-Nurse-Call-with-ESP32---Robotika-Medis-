@@ -1,72 +1,765 @@
-<!doctype html>
-<html lang="id"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Smart Nurse Call System | Robot Medis 2026</title>
-<style>
-*{box-sizing:border-box}body{margin:0;background:#f5f7fb;color:#0f172a;font:16px/1.5 system-ui,sans-serif}
-header{background:#0f172a;color:white}main,nav{width:min(1080px,92%);margin:auto}nav,.line,.controls{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}nav{padding:18px 0}nav strong{font-size:19px}nav span{color:#cbd5e1;font-size:14px}
-h1{font-size:clamp(24px,4vw,36px);letter-spacing:-1px;margin:28px 0 20px}h2{font-size:20px;margin:24px 0 12px}p{margin:6px 0;color:#475569}#link{font-weight:600}section,.scroll{background:white;border:1px solid #dce2ed;border-radius:10px;overflow:auto}section{padding:24px;border-left:6px solid var(--tone)}#title{font-size:28px;font-weight:700;color:var(--tone)}small,th{font-size:14px;font-weight:600;color:#475569}button{font:600 15px system-ui;background:#2563eb;border:0;color:white;border-radius:7px;padding:12px 18px;cursor:pointer}button:hover{background:#1744af}button:disabled{background:#e2e8f0;color:#526078;cursor:default}#demo{margin-top:20px;padding:16px;background:#e6efff;border-radius:8px}#demo button{background:white;color:#1844a2;border:1px solid #a9c3f8}#demo button:hover{background:#dce8ff}table{border-collapse:collapse;width:100%;white-space:nowrap;text-align:left}td,th{padding:13px 16px;border-bottom:1px solid #e2e8f0}th{background:#f9fafb}footer{font-size:14px;color:#475569;margin:20px 0 36px}#empty{text-align:center;padding:30px}#error{color:#ae1736}
-</style>
-<header><nav><strong>Smart Nurse Call</strong><span>Robot Medis 2026 &nbsp; / &nbsp; Prototipe pendidikan</span></nav></header>
-<main><div class="line"><h1>Ruang 01</h1><div id="link" role="status"></div></div>
-<section id="box" class="line"><div aria-live="polite"><small id="label"></small><div id="title"></div><p id="detail"></p></div><button id="action" disabled>Terima panggilan</button></section>
-<div id="demo" hidden><div class="controls"><b>Simulasi tombol BOOT</b><button data-ms="650">Biasa &nbsp; 0,65 dtk</button><button data-ms="3500">Bantuan &nbsp; 3,5 dtk</button><button data-ms="6100">Darurat &nbsp; 6,1 dtk</button></div></div>
-<p id="error" role="alert"></p>
-<div class="line"><h2>Riwayat panggilan</h2><p id="stats"></p></div>
-<div class="scroll"><table><thead><tr><th>No.</th><th>Waktu</th><th>Durasi</th><th>Prioritas</th><th>Status</th><th>Sumber</th></tr></thead><tbody id="history"></tbody></table><p id="empty">Belum ada panggilan pada sesi ini.</p></div>
-<footer>Durasi dihitung saat tombol dilepas. Panggilan biasa di bawah 2 detik, bantuan 2–5 detik, darurat di atas 5 detik.<br>Data hanya tersimpan selama sesi. Gunakan untuk simulasi kelas.</footer></main>
-<script>
-const el=id=>document.getElementById(id), demo=true
-const names=['Panggilan biasa','Butuh bantuan','Darurat'],colors=['#2354bd','#985200','#be123c'],states=['Menunggu','Diterima','Selesai']
-let data={source:demo?'Demo simulasi':'',online:demo,rows:[]}, current, failed=false, busy=false
-const duration=x=>(x.ms/1000).toLocaleString('id-ID',{minimumFractionDigits:2,maximumFractionDigits:3})+' dtk'
-function draw(){
- const rows=data.rows, pending=rows.filter(x=>x.status<2).sort((a,b)=>b.priority-a.priority||a.id-b.id)
- current=pending[0]
- const x=current
- el('link').textContent=failed?'Monitor tidak terjangkau':demo?'Simulasi tanpa ROS':data.online?data.source+' terhubung':data.source?data.source+' terputus':'Menunggu Publisher'
- el('link').style.color=failed||!data.online?'#a4410e':'#116454'
- el('box').style.setProperty('--tone',x?colors[x.priority]:'#475569')
- el('label').textContent=x?'Panggilan #'+x.id+' / '+states[x.status]:'Status ruangan'
- el('title').textContent=x?names[x.priority]:failed||!data.online?'Menunggu koneksi':'Tidak ada panggilan aktif'
- el('detail').textContent=x?x.at+'   /   '+duration(x)+'   /   '+x.source:demo?'Pilih durasi untuk mencoba alur panggilan.':data.online&&!failed?'Siap menerima panggilan.':'Periksa node ROS 2 dan sumber data.'
- el('action').disabled=!x||failed||busy
- el('action').textContent=x&&x.status?'Tandai selesai':'Terima panggilan'
- el('stats').textContent=pending.length+' aktif dari '+rows.length+' panggilan'
- el('empty').hidden=!!rows.length
- const body=el('history');body.replaceChildren()
- for(const row of [...rows].reverse()){
-   const tr=body.insertRow()
-   for(const value of [row.id,row.at,duration(row),names[row.priority],states[row.status],row.source])tr.insertCell().textContent=value
-   tr.cells[3].style.color=colors[row.priority];tr.cells[3].style.fontWeight='600'
- }
-}
-async function refresh(){
- if(busy)return
- busy=true
- try{
- const response=await fetch('/state',{signal:AbortSignal.timeout(2500)})
- if(!response.ok)throw Error()
- data=await response.json();failed=false
- }catch{failed=true}
- busy=false;draw()
-}
-el('action').onclick=async()=>{
- if(!current||failed||busy)return
- el('error').textContent=''
- if(demo){current.status++;draw();return}
- busy=true;el('action').disabled=true
- try{
- const r=await fetch('/act/'+current.id+'/'+(current.status+1),{method:'POST',headers:{'X-Nurse':'desk'},signal:AbortSignal.timeout(2500)})
- if(!r.ok)throw Error()
- }catch{el('error').textContent='Konfirmasi gagal. Periksa status terbaru.'}
- busy=false;refresh()
-}
-if(demo){
- el('demo').hidden=false
- document.querySelectorAll('[data-ms]').forEach(b=>b.onclick=()=>{
- const ms=Number(b.dataset.ms)
- data.rows.push({id:data.rows.length+1,ms,priority:ms>5000?2:ms>=2000?1:0,at:new Date().toTimeString().slice(0,8),source:'Demo simulasi',status:0});draw()
- })
- draw()
-}else{refresh();setInterval(refresh,500)}
-</script></html>
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1"
+    >
+
+    <title>
+        Smart Nurse Call System | Robot Medis 2026
+    </title>
+
+    <!-- ==================================================
+         CSS - DESAIN DASHBOARD
+    =================================================== -->
+
+    <style>
+
+        /* Pengaturan dasar */
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #f5f7fb;
+            color: #0f172a;
+            font: 16px/1.5 system-ui, sans-serif;
+        }
+
+        /* Header dan navigasi */
+
+        header {
+            background: #0f172a;
+            color: white;
+        }
+
+        main,
+        nav {
+            width: min(1080px, 92%);
+            margin: auto;
+        }
+
+        nav,
+        .line,
+        .controls {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        nav {
+            padding: 18px 0;
+        }
+
+        nav strong {
+            font-size: 19px;
+        }
+
+        nav span {
+            color: #cbd5e1;
+            font-size: 14px;
+        }
+
+        /* Pengaturan teks */
+
+        h1 {
+            font-size: clamp(24px, 4vw, 36px);
+            letter-spacing: -1px;
+            margin: 28px 0 20px;
+        }
+
+        h2 {
+            font-size: 20px;
+            margin: 24px 0 12px;
+        }
+
+        p {
+            margin: 6px 0;
+            color: #475569;
+        }
+
+        small,
+        th {
+            font-size: 14px;
+            font-weight: 600;
+            color: #475569;
+        }
+
+        /* Indikator koneksi */
+
+        #link {
+            font-weight: 600;
+        }
+
+        /* Panel status panggilan */
+
+        section,
+        .scroll {
+            background: white;
+            border: 1px solid #dce2ed;
+            border-radius: 10px;
+            overflow: auto;
+        }
+
+        section {
+            padding: 24px;
+            border-left: 6px solid var(--tone);
+        }
+
+        #title {
+            font-size: 28px;
+            font-weight: 700;
+            color: var(--tone);
+        }
+
+        /* Tombol kontrol */
+
+        button {
+            font: 600 15px system-ui;
+            background: #2563eb;
+            border: 0;
+            color: white;
+            border-radius: 7px;
+            padding: 12px 18px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #1744af;
+        }
+
+        button:disabled {
+            background: #e2e8f0;
+            color: #526078;
+            cursor: default;
+        }
+
+        /* Panel simulasi tombol BOOT */
+
+        #demo {
+            margin-top: 20px;
+            padding: 16px;
+            background: #e6efff;
+            border-radius: 8px;
+        }
+
+        #demo button {
+            background: white;
+            color: #1844a2;
+            border: 1px solid #a9c3f8;
+        }
+
+        #demo button:hover {
+            background: #dce8ff;
+        }
+
+        /* Tabel riwayat panggilan */
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            white-space: nowrap;
+            text-align: left;
+        }
+
+        td,
+        th {
+            padding: 13px 16px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        th {
+            background: #f9fafb;
+        }
+
+        /* Kondisi ketika belum ada panggilan */
+
+        #empty {
+            text-align: center;
+            padding: 30px;
+        }
+
+        /* Pesan kesalahan */
+
+        #error {
+            color: #ae1736;
+        }
+
+        /* Footer */
+
+        footer {
+            font-size: 14px;
+            color: #475569;
+            margin: 20px 0 36px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- ==================================================
+         HEADER DASHBOARD
+    =================================================== -->
+
+    <header>
+        <nav>
+
+            <strong>Smart Nurse Call</strong>
+
+            <span>
+                Robot Medis 2026
+                &nbsp; / &nbsp;
+                Prototipe pendidikan
+            </span>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Identitas ruangan dan status sistem -->
+
+        <div class="line">
+
+            <h1>Ruang 01</h1>
+
+            <div
+                id="link"
+                role="status">
+            </div>
+
+        </div>
+
+        <!-- ==================================================
+             PANEL STATUS PANGGILAN
+        =================================================== -->
+
+        <section id="box" class="line">
+
+            <div aria-live="polite">
+
+                <small id="label"></small>
+
+                <div id="title"></div>
+
+                <p id="detail"></p>
+
+            </div>
+
+            <button id="action" disabled>
+                Terima panggilan
+            </button>
+
+        </section>
+
+        <!-- ==================================================
+             SIMULASI TOMBOL BOOT ESP32
+        =================================================== -->
+
+        <div id="demo" hidden>
+
+            <div class="controls">
+
+                <b>Simulasi tombol BOOT</b>
+
+                <!-- Panggilan biasa -->
+
+                <button data-ms="1000">
+                    Biasa &nbsp; 1 dtk
+                </button>
+
+                <!-- Panggilan bantuan -->
+
+                <button data-ms="3000">
+                    Bantuan &nbsp; 3 dtk
+                </button>
+
+                <!-- Panggilan darurat -->
+
+                <button data-ms="6000">
+                    Darurat &nbsp; 6 dtk
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Pesan kesalahan sistem -->
+
+        <p id="error" role="alert"></p>
+
+        <!-- ==================================================
+             RIWAYAT PANGGILAN
+        =================================================== -->
+
+        <div class="line">
+
+            <h2>Riwayat panggilan</h2>
+
+            <p id="stats"></p>
+
+        </div>
+
+        <div class="scroll">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>No.</th>
+                        <th>Waktu</th>
+                        <th>Durasi</th>
+                        <th>Prioritas</th>
+                        <th>Status</th>
+                        <th>Sumber</th>
+                    </tr>
+                </thead>
+
+                <tbody id="history"></tbody>
+
+            </table>
+
+            <p id="empty">
+                Belum ada panggilan pada sesi ini.
+            </p>
+
+        </div>
+
+        <!-- ==================================================
+             FOOTER
+        =================================================== -->
+
+        <footer>
+
+            Durasi dihitung saat tombol dilepas.
+            Panggilan biasa di bawah 2 detik,
+            bantuan 2–5 detik,
+            darurat di atas 5 detik.
+
+            <br>
+
+            Data hanya tersimpan selama sesi.
+            Gunakan untuk simulasi kelas.
+
+        </footer>
+
+    </main>
+
+    <!-- ==================================================
+         JAVASCRIPT - LOGIKA DASHBOARD
+    =================================================== -->
+
+    <script>
+
+        // ==================================================
+        // 1. INISIALISASI SISTEM
+        // ==================================================
+
+        const el = id => document.getElementById(id);
+
+        // Mengaktifkan mode simulasi untuk GitHub Pages
+
+        const demo = true;
+
+
+        // Kategori prioritas panggilan
+
+        const names = [
+            'Panggilan biasa',
+            'Butuh bantuan',
+            'Darurat'
+        ];
+
+
+        // Warna indikator prioritas
+
+        const colors = [
+            '#2354bd', // Biru
+            '#985200', // Oranye
+            '#be123c'  // Merah
+        ];
+
+
+        // Status penanganan panggilan
+
+        const states = [
+            'Menunggu',
+            'Diterima',
+            'Selesai'
+        ];
+
+
+        // Penyimpanan data panggilan
+
+        let data = {
+            source: demo ? 'Demo simulasi' : '',
+            online: demo,
+            rows: []
+        };
+
+        let current;
+        let failed = false;
+        let busy = false;
+
+
+        // ==================================================
+        // 2. KONVERSI DURASI PENEKANAN TOMBOL
+        // ==================================================
+
+        // Mengubah satuan milidetik menjadi detik
+
+        const duration = x =>
+            (x.ms / 1000).toLocaleString('id-ID', {
+                minimumFractionDigits: 0,
+                maximumFractionDigits: 3
+            }) + ' dtk';
+
+
+        // ==================================================
+        // 3. MENAMPILKAN DATA DASHBOARD
+        // ==================================================
+
+        function draw() {
+
+            const rows = data.rows;
+
+
+            // Memilih panggilan yang belum selesai
+
+            const pending = rows
+                .filter(x => x.status < 2)
+
+                // Mengurutkan berdasarkan prioritas tertinggi.
+                // Jika prioritas sama, nomor terkecil didahulukan.
+
+                .sort((a, b) =>
+                    b.priority - a.priority ||
+                    a.id - b.id
+                );
+
+            current = pending[0];
+
+            const x = current;
+
+
+            // ==============================================
+            // 3.1 STATUS KONEKSI DAN MODE SISTEM
+            // ==============================================
+
+            el('link').textContent =
+                failed
+                    ? 'Monitor tidak terjangkau'
+                    : demo
+                        ? 'Simulasi tanpa ROS'
+                        : data.online
+                            ? data.source + ' terhubung'
+                            : data.source
+                                ? data.source + ' terputus'
+                                : 'Menunggu Publisher';
+
+            el('link').style.color =
+                failed || !data.online
+                    ? '#a4410e'
+                    : '#116454';
+
+
+            // ==============================================
+            // 3.2 WARNA INDIKATOR PRIORITAS
+            // ==============================================
+
+            el('box').style.setProperty(
+                '--tone',
+                x ? colors[x.priority] : '#475569'
+            );
+
+
+            // ==============================================
+            // 3.3 INFORMASI STATUS PANGGILAN
+            // ==============================================
+
+            el('label').textContent = x
+                ? 'Panggilan #' + x.id +
+                  ' / ' + states[x.status]
+                : 'Status ruangan';
+
+            el('title').textContent = x
+                ? names[x.priority]
+                : failed || !data.online
+                    ? 'Menunggu koneksi'
+                    : 'Tidak ada panggilan aktif';
+
+            el('detail').textContent = x
+                ? x.at + ' / ' +
+                  duration(x) + ' / ' +
+                  x.source
+                : demo
+                    ? 'Pilih durasi untuk mencoba alur panggilan.'
+                    : data.online && !failed
+                        ? 'Siap menerima panggilan.'
+                        : 'Periksa node ROS 2 dan sumber data.';
+
+
+            // ==============================================
+            // 3.4 TOMBOL PENERIMAAN PANGGILAN
+            // ==============================================
+
+            el('action').disabled =
+                !x || failed || busy;
+
+            el('action').textContent =
+                x && x.status
+                    ? 'Tandai selesai'
+                    : 'Terima panggilan';
+
+
+            // ==============================================
+            // 3.5 JUMLAH PANGGILAN AKTIF
+            // ==============================================
+
+            el('stats').textContent =
+                pending.length +
+                ' aktif dari ' +
+                rows.length +
+                ' panggilan';
+
+            el('empty').hidden = !!rows.length;
+
+
+            // ==============================================
+            // 3.6 TABEL RIWAYAT PANGGILAN
+            // ==============================================
+
+            const body = el('history');
+
+            body.replaceChildren();
+
+            for (const row of [...rows].reverse()) {
+
+                const tr = body.insertRow();
+
+                const values = [
+                    row.id,
+                    row.at,
+                    duration(row),
+                    names[row.priority],
+                    states[row.status],
+                    row.source
+                ];
+
+                for (const value of values) {
+                    tr.insertCell().textContent = value;
+                }
+
+
+                // Memberikan warna berdasarkan prioritas
+
+                tr.cells[3].style.color =
+                    colors[row.priority];
+
+                tr.cells[3].style.fontWeight = '600';
+
+            }
+        }
+
+
+        // ==================================================
+        // 4. KOMUNIKASI DENGAN SERVER ROS 2
+        // ==================================================
+
+        // Fungsi ini digunakan ketika mode simulasi dinonaktifkan.
+
+        async function refresh() {
+
+            if (busy) return;
+
+            busy = true;
+
+            try {
+
+                const response = await fetch('/state', {
+                    signal: AbortSignal.timeout(2500)
+                });
+
+                if (!response.ok) {
+                    throw new Error();
+                }
+
+                data = await response.json();
+
+                failed = false;
+
+            } catch {
+
+                failed = true;
+
+            }
+
+            busy = false;
+
+            draw();
+        }
+
+
+        // ==================================================
+        // 5. PENERIMAAN DAN PENYELESAIAN PANGGILAN
+        // ==================================================
+
+        el('action').onclick = async () => {
+
+            if (!current || failed || busy) return;
+
+            el('error').textContent = '';
+
+
+            // Penanganan dalam mode simulasi
+
+            if (demo) {
+
+                current.status++;
+
+                draw();
+
+                return;
+            }
+
+
+            // Penanganan dalam mode ROS 2
+
+            busy = true;
+
+            el('action').disabled = true;
+
+            try {
+
+                const response = await fetch(
+
+                    '/act/' +
+                    current.id +
+                    '/' +
+                    (current.status + 1),
+
+                    {
+                        method: 'POST',
+
+                        headers: {
+                            'X-Nurse': 'desk'
+                        },
+
+                        signal: AbortSignal.timeout(2500)
+                    }
+                );
+
+                if (!response.ok) {
+                    throw new Error();
+                }
+
+            } catch {
+
+                el('error').textContent =
+                    'Konfirmasi gagal. Periksa status terbaru.';
+
+            }
+
+            busy = false;
+
+            refresh();
+        };
+
+
+        // ==================================================
+        // 6. SIMULASI TOMBOL BOOT ESP32
+        // ==================================================
+
+        if (demo) {
+
+            // Menampilkan panel simulasi
+
+            el('demo').hidden = false;
+
+            document
+                .querySelectorAll('[data-ms]')
+                .forEach(button => {
+
+                    button.onclick = () => {
+
+                        const ms = Number(button.dataset.ms);
+
+
+                        // ==================================
+                        // 6.1 KLASIFIKASI PRIORITAS
+                        // ==================================
+
+                        // Prioritas 0 = Panggilan biasa
+                        // Prioritas 1 = Butuh bantuan
+                        // Prioritas 2 = Darurat
+
+                        const priority =
+                            ms > 5000
+                                ? 2
+                                : ms >= 2000
+                                    ? 1
+                                    : 0;
+
+
+                        // ==================================
+                        // 6.2 PENYIMPANAN DATA PANGGILAN
+                        // ==================================
+
+                        data.rows.push({
+
+                            id: data.rows.length + 1,
+
+                            ms: ms,
+
+                            priority: priority,
+
+                            at: new Date()
+                                .toTimeString()
+                                .slice(0, 8),
+
+                            source: 'Demo simulasi',
+
+                            status: 0
+
+                        });
+
+
+                        // Memperbarui tampilan dashboard
+
+                        draw();
+                    };
+
+                });
+
+
+            // Menampilkan kondisi awal dashboard
+
+            draw();
+
+        } else {
+
+            // ==============================================
+            // 7. MODE MONITORING ROS 2
+            // ==============================================
+
+            refresh();
+
+            // Memperbarui dashboard setiap 500 milidetik
+
+            setInterval(refresh, 500);
+        }
+
+    </script>
+
+</body>
+
+</html>
