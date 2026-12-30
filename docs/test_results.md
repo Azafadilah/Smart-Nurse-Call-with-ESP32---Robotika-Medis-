@@ -72,5 +72,34 @@ Jeda pengiriman 5,599 detik mencakup waktu sebelum dan sesudah indikator berubah
 
 ### Kesimpulan
 Pada skenario simulasi yang diuji, dashboard mengelompokkan panggilan, mendahulukan prioritas tertinggi, mempertahankan riwayat, serta menampilkan perubahan koneksi sesuai harapan. Pengujian lanjutan perlu menggunakan tombol BOOT dan kedua node ROS 2 untuk memverifikasi alur dari perangkat hingga layar.
-### 3.3 Dashboard
-[Tempel hasil uji perangkat dan pisahkan dari hasil simulasi.]
+
+### 3.3 Dashboard Monitoring
+
+![Dashboard Smart Nurse Call System](../images/04-darurat.png)
+
+Dashboard Smart Nurse Call System digunakan untuk menampilkan
+informasi panggilan, durasi penekanan tombol, tingkat prioritas,
+status penanganan, dan riwayat panggilan secara real-time.
+
+Berdasarkan hasil pengujian simulasi, dashboard mampu
+menampilkan tiga kategori panggilan sebagai berikut.
+
+| Durasi Penekanan | Kategori | Indikator Warna |
+|---|---|---|
+| 1 detik | Panggilan biasa | 🔵 Biru |
+| 3 detik | Butuh bantuan | 🟠 Oranye |
+| 6 detik | Darurat | 🔴 Merah |
+
+Dashboard juga dilengkapi dengan beberapa fitur utama:
+
+- Monitoring status koneksi.
+- Klasifikasi prioritas panggilan otomatis.
+- Pencatatan waktu dan durasi panggilan.
+- Pengelolaan antrean berdasarkan prioritas.
+- Penerimaan dan penyelesaian panggilan.
+- Penyimpanan riwayat panggilan selama sesi berlangsung.
+
+Hasil pengujian simulasi menunjukkan bahwa dashboard
+mampu memberikan informasi secara terstruktur dan
+mempermudah pengguna dalam mengidentifikasi tingkat
+prioritas setiap panggilan.
