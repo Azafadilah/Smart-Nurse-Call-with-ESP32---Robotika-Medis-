@@ -1,14 +1,42 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd"
+  schematypens="http://www.w3.org/2001/XMLSchema"?>
+
 <package format="3">
-<name>nurse_call</name>
-<version>1.0.0</version>
-<description>Simulator panggilan perawat satu kamar</description>
-<maintainer email="team@example.org">Tim UAS</maintainer>
-<license>Unspecified</license>
-<buildtool_depend>ament_python</buildtool_depend>
-<exec_depend>rclpy</exec_depend>
-<exec_depend>std_msgs</exec_depend>
-<exec_depend>python3-serial</exec_depend>
-<export>
-<build_type>ament_python</build_type>
-</export>
+
+  <name>nurse_call</name>
+
+  <version>1.0.0</version>
+
+  <description>
+    Smart Nurse Call System berbasis ESP32 dan ROS 2
+    dengan klasifikasi prioritas panggilan berdasarkan
+    durasi penekanan tombol BOOT dan dashboard monitoring.
+  </description>
+
+  <maintainer email="team@example.org">
+    Tim Smart Nurse Call System
+  </maintainer>
+
+  <license>Unspecified</license>
+
+  <author>Sultan Rayyanir Yursyadul Rizq</author>
+  <author>Jordi Dwi Setiawan</author>
+  <author>Azaria Fadilah</author>
+
+  <!-- ROS 2 Dependencies -->
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+
+  <!-- ESP32 Serial Communication -->
+  <exec_depend>python3-serial</exec_depend>
+
+  <!-- Testing Dependencies -->
+  <test_depend>python3-pytest</test_depend>
+
+  <!-- Build Configuration -->
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+
 </package>
