@@ -1,10 +1,11 @@
 import time
 import serial
 import rclpy
+from rclpy.executors import ExternalShutdownException
 from std_msgs.msg import String
 from .model import parse
 
-def main():
+def main(stop_event=None):
     rclpy.init()
     node = rclpy.create_node('nurse_input')
     pub = node.create_publisher(String, '/nurse_call', 20)
@@ -16,7 +17,7 @@ def main():
         nonlocal device, retry, tick
         if sim:
             tick += 1
-            value = (650, 3500, 6100)[(tick // 6 - 1) % 3]
+            value = (1000, 3000, 6000)[(tick // 6 - 1) % 3]
             line = 'SIM:' + str(value) if tick % 6 == 0 else 'SIM'
         else:
             if time.monotonic() < retry:
@@ -43,8 +44,12 @@ def main():
 
     node.create_timer(1.0 if sim else 0.02, poll)
     try:
-        rclpy.spin(node)
-    except KeyboardInterrupt:
+        if stop_event is None:
+            rclpy.spin(node)
+        else:
+            while rclpy.ok() and not stop_event.is_set():
+                rclpy.spin_once(node, timeout_sec=0.2)
+    except (KeyboardInterrupt, ExternalShutdownException):
         pass
     finally:
         if device:

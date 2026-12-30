@@ -1,11 +1,13 @@
 # Mulai di sini
+
+**Windows x64** — Ikuti [panduan launcher Windows](README.md) untuk menjalankan dua node ROS 2 lewat MULAI.bat. Petunjuk manual di bawah untuk demo antarmuka dan Ubuntu.
 [Halaman utama](README.md) · [Instalasi](docs/installation_guide.md) · [Penggunaan](docs/user_guide.md)
 
 ## 1. Coba simulasi
 Ekstrak ZIP dan buka dashboard/index.html. Klik Biasa, Bantuan dan Darurat. Terima lalu selesaikan tiap panggilan. Untuk GitHub Pages gunakan main dan /(root). Halaman utama mengarahkan pengunjung ke demo. Demo tidak membaca ESP32.
 
 ## 2. Jalankan proyek
-Simpan folder sebagai ~/NurseCall di Ubuntu. Ikuti panduan instalasi di atas. Firmware ada di [NurseCall.ino](hardware/NurseCall/NurseCall.ino). Dari direktori utama proyek, jalankan perintah ini setelah instalasi dependensi.
+Simpan folder sebagai ~/NurseCall di Ubuntu. Ikuti panduan instalasi di atas. Firmware ada di [NurseCall.ino](Hardware/NurseCall/NurseCall.ino). Dari direktori utama proyek, jalankan perintah ini setelah instalasi dependensi.
 
 ```bash
 python3 tests/test_nurse_call.py

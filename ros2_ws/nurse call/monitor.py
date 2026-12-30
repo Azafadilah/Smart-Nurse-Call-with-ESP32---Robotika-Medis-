@@ -32,8 +32,9 @@ class Handler(BaseHTTPRequestHandler):
         ok = self.server.desk.act(int(m[1]), int(m[2]))
         self.reply(b'{}', code=200 if ok else 409)
 
-def main():
+def main(stop_event=None):
     import rclpy
+    from rclpy.executors import ExternalShutdownException
     from std_msgs.msg import String
     server = ThreadingHTTPServer(('127.0.0.1', 8765), Handler)
     server.desk = Desk()
@@ -43,8 +44,12 @@ def main():
     Thread(target=server.serve_forever, daemon=True).start()
     node.get_logger().info('Buka http://127.0.0.1:8765/')
     try:
-        rclpy.spin(node)
-    except KeyboardInterrupt:
+        if stop_event is None:
+            rclpy.spin(node)
+        else:
+            while rclpy.ok() and not stop_event.is_set():
+                rclpy.spin_once(node, timeout_sec=0.2)
+    except (KeyboardInterrupt, ExternalShutdownException):
         pass
     finally:
         server.shutdown()

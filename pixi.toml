@@ -1,0 +1,15 @@
+[workspace]
+name = "smart-nurse-call"
+version = "1.0.0"
+channels = ["conda-forge", "robostack-jazzy"]
+platforms = ["win-64"]
+
+[dependencies]
+python = "3.12.*"
+ros-jazzy-rclpy = "*"
+ros-jazzy-std-msgs = "*"
+ros-jazzy-rmw-fastrtps-cpp = "*"
+ros-jazzy-ros2node = "*"
+ros-jazzy-ros2topic = "*"
+ros-jazzy-ros2run = "*"
+pyserial = "3.5.*"

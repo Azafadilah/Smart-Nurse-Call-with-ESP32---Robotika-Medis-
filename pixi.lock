@@ -1,0 +1,3726 @@
+version: 7
+platforms:
+- name: win-64
+  virtual-packages:
+  - __win=10.0
+  - __archspec=0=x86_64
+environments:
+  default:
+    channels:
+    - url: https://conda.anaconda.org/conda-forge/
+    - url: https://conda.anaconda.org/robostack-jazzy/
+    packages:
+      win-64:
+      - conda: https://conda.anaconda.org/conda-forge/noarch/argcomplete-3.9.3-pyh5ded981_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/ca-certificates-2026.11.20-h4c7d964_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/catkin_pkg-1.1.1-pyhd8ed1ab_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/colorama-0.4.6-pyhd8ed1ab_1.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/docutils-0.23.2-pyh5ded981_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/empy-4.2.1-pyhcf101f3_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/exceptiongroup-1.3.2-pyh5ded981_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/flake8-7.5.0-pyhd8ed1ab_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/flake8-builtins-3.2.0-pyhd8ed1ab_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/flake8-comprehensions-3.17.0-pyhd8ed1ab_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/flake8-docstrings-1.7.0-pyhd8ed1ab_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/flake8-import-order-0.19.2-pyhd8ed1ab_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/flake8-quotes-3.4.0-pyhd8ed1ab_1.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/importlib-metadata-10.2.0-pyh5ded981_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/importlib_resources-7.1.0-pyhd8ed1ab_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/iniconfig-2.3.1-pyhd8ed1ab_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/lark-parser-0.12.0-pyhd8ed1ab_1.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/lazy-importer-0.1.0-pyh5ded981_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/mccabe-0.7.0-pyhd8ed1ab_1.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/packaging-26.4-pyhc364b38_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/pluggy-1.7.0-pyh5ded981_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/pycodestyle-2.15.0-pyh5ded981_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/pydocstyle-6.3.0-pyhd8ed1ab_1.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/pyflakes-4.1.0-pyhd8ed1ab_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/pygments-2.21.1-pyh5ded981_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/pyparsing-3.3.4-pyh5ded981_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/pyserial-3.5-pyhcf101f3_2.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/pytest-9.2.0-pyhc364b38_1.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/python-dateutil-4.0.0-pyh5ded981_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/python-tzdata-2026.6-pyh5ded981_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/python_abi-3.12-9_cp312.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/setuptools-84.2.1-pyhe730653_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/snowballstemmer-3.2.1-pyhd8ed1ab_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/tomli-2.5.0-pyh5ded981_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/typing_extensions-4.16.0-pyhcf101f3_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/tzdata-2026e-h5d301ff_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/zipp-4.1.2-pyh5ded981_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/bzip2-1.0.8-h0ad9c76_10.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/cmake-4.5.1-hfcf3192_1.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/cppcheck-2.23.0-py312hf0c8d01_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/cyclonedds-0.10.5-he909580_1.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/fmt-12.1.0-h1ced75a_1.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/foonathan-memory-0.7.4-h5112557_1.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/gmock-1.18.0-h4f519af_1.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/gtest-1.18.0-h477610d_1.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/icu-79.1-h5112557_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/krb5-1.22.5-pl5321hc8d586f_2.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/libblas-3.11.0-12_h8455456_mkl.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/libcblas-3.11.0-12_h2a3cdd5_mkl.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/libcurl-8.24.0-hbbc124c_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/libexpat-2.11.0-h5461014_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/libffi-3.7.0-h3d046cb_1.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/libglib-2.90.3-h7c262e9_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/libhwloc-2.15.0-default_hae90fe0_1001.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/libiceoryx-binding-c-2.95.8-h480d27c_5.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/libiceoryx-hoofs-2.95.8-h10852e2_5.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/libiceoryx-platform-2.95.8-h477610d_5.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/libiceoryx-posh-2.95.8-he66a732_5.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/libiconv-1.18-hc1393d2_3.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/libintl-0.22.5-h5728263_4.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/liblapack-3.11.0-12_hf9ab0e9_mkl.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/liblzma-5.8.5-h6590445_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/libpsl-0.23.3-h6a2ebfe_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/libpython-3.12.16-hfb4101e_0_cpython.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/libsqlite-3.55.0-h6990d8e_100.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/libssh2-1.11.1-h7d29b90_3.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/libuv-1.52.1-h6a83c73_1.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/libwinpthread-12.0.0.r688.g6b2176247.1-h57928b3_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/libxml2-16-2.15.4-hff74698_2.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/libxml2-2.15.4-hf08daa0_2.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/libzlib-1.3.2-h6590445_4.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/llvm-openmp-23.1.7-ha52be66_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/mkl-2026.3.0-h5461014_544.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/numpy-2.5.5-py312ha3f287d_1.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/openssl-3.6.5-hf411b9b_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/pcre2-10.49-h8466c1e_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/pkg-config-0.29.2-hffdb5b9_1013.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/psutil-7.2.2-py312he5662c2_4.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/python-3.12.16-hb12b558_0_cpython.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/pyyaml-6.0.5-py312h86e620d_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/spdlog-1.17.0-hd227c35_2.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/tbb-2023.2.0-hdd624b6_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/tcm-1.6.0-hdd624b6_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/tinyxml2-11.0.0-h5112557_1.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/tk-8.6.13-h967ab96_4.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/ucrt-10.0.28000.0-h57928b3_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/uncrustify-0.84.0-he7359fe_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/vc-14.5-h17caf24_46.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/vc14_runtime-14.52.37029-h0e191be_46.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/vcomp14-14.52.37029-h54d7a3b_46.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/yaml-0.2.7-h7a3f0e1_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/yaml-cpp-0.8.0-h5112557_1.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/zstd-1.6.0-h49982e4_0.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros-jazzy-rclpy-7.1.12-h9490d1a_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros-jazzy-rmw-fastrtps-cpp-8.4.4-h9490d1a_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros-jazzy-ros2node-0.32.13-h9490d1a_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros-jazzy-ros2run-0.32.13-h9490d1a_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros-jazzy-ros2topic-0.32.13-h9490d1a_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros-jazzy-std-msgs-5.3.8-h9490d1a_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-action-msgs-2.0.4-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-2.5.6-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-core-2.5.6-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-cppcheck-0.17.5-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-cpplint-0.17.5-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-export-definitions-2.5.6-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-export-dependencies-2.5.6-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-export-include-directories-2.5.6-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-export-interfaces-2.5.6-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-export-libraries-2.5.6-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-export-link-flags-2.5.6-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-export-targets-2.5.6-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-flake8-0.17.5-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-gen-version-h-2.5.6-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-gmock-2.5.6-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-gtest-2.5.6-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-include-directories-2.5.6-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-libraries-2.5.6-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-pep257-0.17.5-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-pytest-2.5.6-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-python-2.5.6-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-ros-0.12.2-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-target-dependencies-2.5.6-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-test-2.5.6-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-uncrustify-0.17.5-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-version-2.5.6-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-copyright-0.17.5-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cppcheck-0.17.5-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cpplint-0.17.5-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-flake8-0.17.5-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-index-cpp-1.8.4-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-index-python-1.8.4-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-lint-0.17.5-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-package-0.16.5-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-pep257-0.17.5-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-uncrustify-0.17.5-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-builtin-interfaces-2.0.4-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-cyclonedds-0.10.5-py312h420ed83_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-distro-mutex-0.19.0-jazzy_26.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-domain-coordinator-0.12.2-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-fastcdr-2.2.8-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-fastrtps-2.14.7-np2py312h679732a_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-fastrtps-cmake-module-3.6.4-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-foonathan-memory-vendor-1.3.1-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-gmock-vendor-1.14.9000-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-gtest-vendor-1.14.9000-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-iceoryx-binding-c-2.95.8-py312h7accfcc_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-iceoryx-hoofs-2.95.8-py312h7accfcc_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-iceoryx-posh-2.95.8-py312h7accfcc_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-libyaml-vendor-1.6.4-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-lifecycle-msgs-2.0.4-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-python-cmake-module-0.11.1-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rcl-9.2.11-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rcl-action-9.2.11-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rcl-interfaces-2.0.4-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rcl-lifecycle-9.2.11-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rcl-logging-interface-3.1.1-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rcl-logging-spdlog-3.1.1-np2py312hcd4b164_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rcl-yaml-param-parser-9.2.11-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rclpy-7.1.12-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rcpputils-2.11.4-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rcutils-6.7.6-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rmw-7.3.4-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rmw-connextdds-0.22.3-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rmw-connextdds-common-0.22.3-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rmw-cyclonedds-cpp-2.2.4-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rmw-dds-common-3.1.1-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rmw-fastrtps-cpp-8.4.4-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rmw-fastrtps-dynamic-cpp-8.4.4-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rmw-fastrtps-shared-cpp-8.4.4-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rmw-implementation-2.15.6-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rmw-implementation-cmake-7.3.4-np2py312hdd89193_26.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ros-environment-4.2.1-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ros-workspace-1.0.3-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ros2cli-0.32.13-np2py312hdd89193_26.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ros2node-0.32.13-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ros2pkg-0.32.13-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ros2run-0.32.13-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ros2topic-0.32.13-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosgraph-msgs-2.0.4-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-adapter-4.6.9-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-cli-4.6.9-np2py312hdd89193_26.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-cmake-4.6.9-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-core-runtime-0.2.1-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-default-runtime-1.6.1-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-dynamic-typesupport-0.1.2-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-dynamic-typesupport-fastrtps-0.1.0-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-generator-c-4.6.9-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-generator-cpp-4.6.9-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-generator-py-0.22.2-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-generator-rs-0.5.0-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-generator-type-description-4.6.9-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-parser-4.6.9-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-pycommon-4.6.9-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-runtime-c-4.6.9-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-runtime-cpp-4.6.9-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-runtime-py-0.13.2-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-typesupport-c-3.2.3-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-typesupport-cpp-3.2.3-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-typesupport-fastrtps-c-3.6.4-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-typesupport-fastrtps-cpp-3.6.4-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-typesupport-interface-4.6.9-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-typesupport-introspection-c-4.6.9-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-typesupport-introspection-cpp-4.6.9-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rpyutils-0.4.2-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rti-connext-dds-cmake-module-0.22.3-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-service-msgs-2.0.4-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-spdlog-vendor-1.6.2-np2py312hcd4b164_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-std-msgs-5.3.8-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-tracetools-8.2.6-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-type-description-interfaces-2.0.4-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-uncrustify-vendor-3.0.1-np2py312hdd89193_25.conda
+      - conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-unique-identifier-msgs-2.5.1-np2py312hdd89193_25.conda
+packages:
+- conda: https://conda.anaconda.org/conda-forge/noarch/argcomplete-3.9.3-pyh5ded981_0.conda
+  sha256: b5a972e047fea041d5e0b750a30815d7603fdd454fc2ad61f7b085fabce77d37
+  md5: aa58f4f3b12caff630211708a653f06d
+  depends:
+  - python >=3.11
+  - python
+  license: Apache-2.0
+  license_family: APACHE
+  run_exports: {}
+  size: 49011
+  timestamp: 1797724266216
+- conda: https://conda.anaconda.org/conda-forge/noarch/ca-certificates-2026.11.20-h4c7d964_0.conda
+  sha256: 9e92b9ee484d3042c22db7d6b731f57e821c96f793c05531b37fd714c6041d48
+  md5: b2198f236b3c75a75814abbac27f687c
+  depends:
+  - __win
+  license: ISC
+  run_exports: {}
+  size: 123558
+  timestamp: 1795239322848
+- conda: https://conda.anaconda.org/conda-forge/noarch/catkin_pkg-1.1.1-pyhd8ed1ab_0.conda
+  sha256: c53d1027a07550751faef1dd38304774fa086ca3273bac64e29e9b7c81196d14
+  md5: f7f3b95952222db98fdcceadb6d967bc
+  depends:
+  - docutils
+  - packaging
+  - pyparsing >=1.5.7
+  - python >=3.11
+  - python-dateutil
+  - setuptools
+  license: BSD-3-Clause
+  license_family: BSD
+  run_exports: {}
+  size: 54898
+  timestamp: 1788990651726
+- conda: https://conda.anaconda.org/conda-forge/noarch/colorama-0.4.6-pyhd8ed1ab_1.conda
+  sha256: ab29d57dc70786c1269633ba3dff20288b81664d3ff8d21af995742e2bb03287
+  md5: 962b9857ee8e7018c22f2776ffa0b2d7
+  depends:
+  - python >=3.9
+  license: BSD-3-Clause
+  license_family: BSD
+  run_exports: {}
+  size: 27011
+  timestamp: 1733218222191
+- conda: https://conda.anaconda.org/conda-forge/noarch/docutils-0.23.2-pyh5ded981_0.conda
+  sha256: 77acb1453ef80f09117f8974fa3e8c77b53b48f80ad5fda0fb95246a9b949e73
+  md5: 8083b4ee3c9b9b6c102ad164695c2ed7
+  depends:
+  - python >=3.11
+  - python
+  license: LGPL-3.0-only
+  license_family: LGPL
+  run_exports: {}
+  size: 459860
+  timestamp: 1797594190842
+- conda: https://conda.anaconda.org/conda-forge/noarch/empy-4.2.1-pyhcf101f3_0.conda
+  sha256: f831ec5f5b8668334144a66597fe36878c9023e064e750c5ea1f4371e92b2249
+  md5: 696485a5ee969484941274d218dfacf5
+  depends:
+  - python >=3.10
+  - python
+  license: BSD-3-Clause
+  license_family: BSD
+  run_exports: {}
+  size: 99405
+  timestamp: 1787208879550
+- conda: https://conda.anaconda.org/conda-forge/noarch/exceptiongroup-1.3.2-pyh5ded981_0.conda
+  sha256: 91df6efaccbc119fc485d31bf6e32ca02b3f52e6def22b4fece6ddc1a98683a1
+  md5: 0af4199bba4905751d25634be9caf7bc
+  depends:
+  - python >=3.11
+  - typing_extensions >=4.6.0
+  - python
+  license: MIT and PSF-2.0
+  run_exports: {}
+  size: 24576
+  timestamp: 1795172939981
+- conda: https://conda.anaconda.org/conda-forge/noarch/flake8-7.5.0-pyhd8ed1ab_0.conda
+  sha256: 5a486c058dc28adabf59a925bc7870cd441cf2b2176fce91aa7bbe3ffba683a1
+  md5: bb325b6182663260b8b5a6bc59c1b6ae
+  depends:
+  - mccabe >=0.7.0,<0.8.0
+  - pycodestyle >=2.15.0,<2.16.0
+  - pyflakes >=4.1.0,<4.2.0
+  - python >=3.11
+  license: MIT
+  license_family: MIT
+  run_exports: {}
+  size: 112796
+  timestamp: 1793294786023
+- conda: https://conda.anaconda.org/conda-forge/noarch/flake8-builtins-3.2.0-pyhd8ed1ab_0.conda
+  sha256: 6f802eb465903e5b6b98b11b463d99b025113fbcbac1e8e416d6a1c9d6c94c91
+  md5: 8dda1e69f8285b8ca47a29ec8fc3620f
+  depends:
+  - flake8
+  - python >=3.11
+  license: GPL-2.0-only
+  license_family: GPL2
+  run_exports: {}
+  size: 26300
+  timestamp: 1793651665016
+- conda: https://conda.anaconda.org/conda-forge/noarch/flake8-comprehensions-3.17.0-pyhd8ed1ab_0.conda
+  sha256: a0427b75e67d6f2f41f7645b850ac028876bee3a11d8fbaa18d88fd61b467a94
+  md5: 9f5bd5fb0aa24273e9cce97830629e20
+  depends:
+  - flake8 >=3.0,!=3.2.0
+  - python >=3.10
+  license: MIT
+  license_family: MIT
+  run_exports: {}
+  size: 14049
+  timestamp: 1757526877129
+- conda: https://conda.anaconda.org/conda-forge/noarch/flake8-docstrings-1.7.0-pyhd8ed1ab_0.conda
+  sha256: e0757805056f7ad3c7172ca4eaf79c9db4a7d23b858aa8fdcdfbd25f8ad7254d
+  md5: d66b253112adf72dc5edeabe41b88dce
+  depends:
+  - flake8 >=3
+  - pydocstyle >=2.1
+  - python >=3.7
+  license: MIT
+  license_family: MIT
+  run_exports: {}
+  size: 10395
+  timestamp: 1675285794906
+- conda: https://conda.anaconda.org/conda-forge/noarch/flake8-import-order-0.19.2-pyhd8ed1ab_0.conda
+  sha256: 046902c4b7b07877e68c5dd638f92ece9416fe1b10153dd7d617b91c4f18946c
+  md5: f4b095568df0c12ab60f8519cb203317
+  depends:
+  - flake8
+  - pycodestyle
+  - python >=3.9
+  - setuptools
+  license: LGPL-3.0-only
+  license_family: LGPL
+  run_exports: {}
+  size: 21041
+  timestamp: 1750969641622
+- conda: https://conda.anaconda.org/conda-forge/noarch/flake8-quotes-3.4.0-pyhd8ed1ab_1.conda
+  sha256: 72129d47a933843df04e98f9afb27b3c2345d89f6c4b6637ea9cd1846960ad67
+  md5: adde488e6dff56bffd2e5f428ae8cded
+  depends:
+  - flake8
+  - python >=3.9
+  license: MIT
+  license_family: MIT
+  run_exports: {}
+  size: 14776
+  timestamp: 1735335323771
+- conda: https://conda.anaconda.org/conda-forge/noarch/importlib-metadata-10.2.0-pyh5ded981_0.conda
+  sha256: 4670f36095cdff467bb855d0f63380aa70ce477dee7e658c325f607f5c361aa2
+  md5: 77a7e23d5556d3d4c2e56e7bc19858b6
+  depends:
+  - python >=3.11
+  - zipp >=3.20
+  - lazy-importer >=0.1
+  - python
+  license: Apache-2.0
+  license_family: APACHE
+  run_exports: {}
+  size: 39335
+  timestamp: 1797404922675
+- conda: https://conda.anaconda.org/conda-forge/noarch/importlib_resources-7.1.0-pyhd8ed1ab_0.conda
+  sha256: a563a51aa522998172838e867e6dedcf630bc45796e8612f5a1f6d73e9c8125a
+  md5: 0ba6225c279baf7ea9473a62ea0ec9ae
+  depends:
+  - python >=3.10
+  - zipp >=3.1.0
+  constrains:
+  - importlib-resources >=7.1.0,<7.1.1.0a0
+  license: Apache-2.0
+  license_family: APACHE
+  run_exports: {}
+  size: 34809
+  timestamp: 1776068839274
+- conda: https://conda.anaconda.org/conda-forge/noarch/iniconfig-2.3.1-pyhd8ed1ab_0.conda
+  sha256: 8f53876d0fb3525235e39635dd55633abe0a4307b1b3ab1415c80a9e0bbdf663
+  md5: c0a803d97dd09da7e2c8b0fdfaa5739b
+  depends:
+  - python >=3.11
+  license: MIT
+  license_family: MIT
+  run_exports: {}
+  size: 14485
+  timestamp: 1791588553866
+- conda: https://conda.anaconda.org/conda-forge/noarch/lark-parser-0.12.0-pyhd8ed1ab_1.conda
+  sha256: 7f1ad9630a87005a90099ad3ff883ac7a3fe5e85b9eb232d1f8ad0a670059cca
+  md5: 222dd97cb2d5da1638de5077da60712f
+  depends:
+  - python >=3.6
+  license: MIT
+  license_family: MIT
+  run_exports: {}
+  size: 86134
+  timestamp: 1725742423890
+- conda: https://conda.anaconda.org/conda-forge/noarch/lazy-importer-0.1.0-pyh5ded981_0.conda
+  sha256: cb9ec600b91232c3025d1660454cd923596f04a656fd8717cc9da1e0caf4053e
+  md5: 05d6acc9def14812494e00904d79639d
+  depends:
+  - python >=3.11
+  - python
+  license: Apache-2.0
+  license_family: APACHE
+  run_exports: {}
+  size: 27814
+  timestamp: 1797358257259
+- conda: https://conda.anaconda.org/conda-forge/noarch/mccabe-0.7.0-pyhd8ed1ab_1.conda
+  sha256: 9b0037171dad0100f0296699a11ae7d355237b55f42f9094aebc0f41512d96a1
+  md5: 827064ddfe0de2917fb29f1da4f8f533
+  depends:
+  - python >=3.9
+  license: MIT
+  license_family: MIT
+  run_exports: {}
+  size: 12934
+  timestamp: 1733216573915
+- conda: https://conda.anaconda.org/conda-forge/noarch/packaging-26.4-pyhc364b38_0.conda
+  sha256: 168392f26ecbcf0156efa425ac730d19466ccffad55b15cb90b7f19683b18a31
+  md5: df83250ef4f2a8c4ed3a3fea9f13f96f
+  depends:
+  - python >=3.10
+  - python
+  license: Apache-2.0
+  license_family: APACHE
+  run_exports: {}
+  size: 123480
+  timestamp: 1795582404902
+- conda: https://conda.anaconda.org/conda-forge/noarch/pluggy-1.7.0-pyh5ded981_0.conda
+  sha256: 34c40106bc3172b3a47656e84837e13a5d4829d413d65f30fb214e7568a09cea
+  md5: 50c6bcd41b7ceaaeeea8852e3198663e
+  depends:
+  - python >=3.11
+  - python
+  license: MIT
+  license_family: MIT
+  run_exports: {}
+  size: 30111
+  timestamp: 1792063298993
+- conda: https://conda.anaconda.org/conda-forge/noarch/pycodestyle-2.15.0-pyh5ded981_0.conda
+  sha256: a1a7373d58dcff0570da5f8b5834b0fc9474a09dd27602c9621c126dc018342a
+  md5: 6ac7726367d7b5b7378630d2e0ef94e6
+  depends:
+  - python >=3.11
+  - python
+  license: MIT
+  license_family: MIT
+  run_exports: {}
+  size: 36832
+  timestamp: 1790193282432
+- conda: https://conda.anaconda.org/conda-forge/noarch/pydocstyle-6.3.0-pyhd8ed1ab_1.conda
+  sha256: 83ab8434e3baf6a018914da4f1c2ae9023e23fb41e131b68b3e3f9ca41ecef61
+  md5: a36aa6e0119331d3280f4bba043314c7
+  depends:
+  - python >=3.9
+  - snowballstemmer >=2.2.0
+  - tomli >=1.2.3
+  license: MIT
+  license_family: MIT
+  run_exports: {}
+  size: 40236
+  timestamp: 1733261742916
+- conda: https://conda.anaconda.org/conda-forge/noarch/pyflakes-4.1.0-pyhd8ed1ab_0.conda
+  sha256: cd893cc29580128b3c4e33bc4464c2e852370555a2e3b80e684479bf26b9422d
+  md5: 0c67b315c77fdeb24cbd02932ee1fc39
+  depends:
+  - python >=3.11
+  license: MIT
+  license_family: MIT
+  run_exports: {}
+  size: 62653
+  timestamp: 1793223168706
+- conda: https://conda.anaconda.org/conda-forge/noarch/pygments-2.21.1-pyh5ded981_0.conda
+  sha256: b62cd638f5c5f82397a3bcac27abdbd05558ac6618bca505556a62ea75144d55
+  md5: 3d05314dab77426ef73571c3889e482e
+  depends:
+  - python >=3.11
+  - python
+  license: BSD-2-Clause
+  license_family: BSD
+  run_exports: {}
+  size: 962623
+  timestamp: 1798022145652
+- conda: https://conda.anaconda.org/conda-forge/noarch/pyparsing-3.3.4-pyh5ded981_0.conda
+  sha256: 9c40df09ef151f81942a09d81a200c1155f13656bf68de376f90b445c0c1ec35
+  md5: a06fbda6db5355ad9a32b5701b5bb47f
+  depends:
+  - python >=3.11
+  - python
+  license: MIT
+  license_family: MIT
+  run_exports: {}
+  size: 112262
+  timestamp: 1797400779129
+- conda: https://conda.anaconda.org/conda-forge/noarch/pyserial-3.5-pyhcf101f3_2.conda
+  sha256: 8c618e8ca376d73133c9971abe45463a48c9cfb529788d609fd19568764941ba
+  md5: b27a6cd32160c34682ce6053b04c12c6
+  depends:
+  - python >=3.10
+  - python
+  license: BSD-3-Clause
+  license_family: BSD
+  run_exports: {}
+  size: 73910
+  timestamp: 1767289527295
+- conda: https://conda.anaconda.org/conda-forge/noarch/pytest-9.2.0-pyhc364b38_1.conda
+  sha256: a9cf3571e80a4e86992502068eb1d29a109e88345c39babf03b10450895056af
+  md5: f0cfded84ced11a9dfb3790c4c1c0b63
+  depends:
+  - colorama
+  - python >=3.10
+  - exceptiongroup >=1
+  - iniconfig >=2
+  - packaging >=24
+  - pluggy >=1.6,<2
+  - pygments >=2.15
+  - tomli >=2
+  - python
+  constrains:
+  - pytest-faulthandler >=2
+  license: MIT
+  license_family: MIT
+  run_exports: {}
+  size: 326683
+  timestamp: 1793214631903
+- conda: https://conda.anaconda.org/conda-forge/noarch/python-dateutil-4.0.0-pyh5ded981_0.conda
+  sha256: 8038f7048c97299f7fe7c8ce957da65b8ada9839afd0f66e345d3096082da975
+  md5: 32ce63457e76085c204f2db1ec8fef01
+  depends:
+  - python >=3.11
+  - python-tzdata
+  - python
+  license: Apache-2.0
+  license_family: APACHE
+  run_exports: {}
+  size: 90142
+  timestamp: 1793535232782
+- conda: https://conda.anaconda.org/conda-forge/noarch/python-tzdata-2026.6-pyh5ded981_0.conda
+  sha256: bb29725d0d84f5e98f221f2f0afbad4a44cd67b016ab48388592c940bbd75a5e
+  md5: cddcce875e2021c3a5b9dbecffb70d92
+  depends:
+  - python >=3.11
+  - python
+  license: Apache-2.0
+  license_family: APACHE
+  run_exports: {}
+  size: 141245
+  timestamp: 1793205938858
+- conda: https://conda.anaconda.org/conda-forge/noarch/python_abi-3.12-9_cp312.conda
+  build_number: 9
+  sha256: ee9c2922e07afc85fc82d5fa82c9ac2c79da3be3283a5e17bf2f2ae38dbd02fb
+  md5: 4c32076993e6270825441d059ab5c18b
+  constrains:
+  - python 3.12.* *_cpython
+  license: BSD-3-Clause
+  license_family: BSD
+  run_exports: {}
+  size: 6751
+  timestamp: 1788302823694
+- conda: https://conda.anaconda.org/conda-forge/noarch/setuptools-84.2.1-pyhe730653_0.conda
+  sha256: 17add609d1a31c874e39a03935072be59bcafb06d42383eceabea746d12e6025
+  md5: d41f95b8f1553165b2cc2f37162dac9c
+  depends:
+  - python >=3.11
+  license: MIT
+  license_family: MIT
+  run_exports: {}
+  size: 567436
+  timestamp: 1792571495729
+- conda: https://conda.anaconda.org/conda-forge/noarch/snowballstemmer-3.2.1-pyhd8ed1ab_0.conda
+  sha256: b1f9efce49ee6d29ab78ada2f7eea8ffb27cd08fa447acf85cedf1f44e4b9b35
+  md5: 0eae60803e1f169d5534f85235ef456a
+  depends:
+  - python >=3.11
+  license: BSD-3-Clause
+  license_family: BSD
+  run_exports: {}
+  size: 82768
+  timestamp: 1796376647568
+- conda: https://conda.anaconda.org/conda-forge/noarch/tomli-2.5.0-pyh5ded981_0.conda
+  sha256: 93b6f517fb7adff00b62be02b798d384a1b34d0e368fdb576fb248bcb3bb9ec7
+  md5: 36d6a162326c52d6339c8b606f43932d
+  depends:
+  - python >=3.11
+  - python
+  license: MIT
+  license_family: MIT
+  run_exports: {}
+  size: 21687
+  timestamp: 1791394576814
+- conda: https://conda.anaconda.org/conda-forge/noarch/typing_extensions-4.16.0-pyhcf101f3_0.conda
+  sha256: 2d888f90af0686044882c74193ec80a90ec1943145d94a7b1b048958acda1848
+  md5: c70ad746c22219b9700931707482992c
+  depends:
+  - python >=3.10
+  - python
+  license: PSF-2.0
+  license_family: PSF
+  run_exports: {}
+  size: 52631
+  timestamp: 1783002732887
+- conda: https://conda.anaconda.org/conda-forge/noarch/tzdata-2026e-h5d301ff_0.conda
+  sha256: 2b7ca858879f183ce2dcc65b300f48a0133d5430550f35b23d80d405a0788dbf
+  md5: abccc3810d2b97e570dee487f2b46e38
+  license: LicenseRef-Public-Domain
+  run_exports: {}
+  size: 119208
+  timestamp: 1792758382821
+- conda: https://conda.anaconda.org/conda-forge/noarch/zipp-4.1.2-pyh5ded981_0.conda
+  sha256: 4e5c50cf5ecc00d83a20b987c52d49b78fa96026437ab09b11f4b7c46b7fc061
+  md5: 3a99defa674883e167603f141728de7e
+  depends:
+  - python >=3.11
+  - python
+  license: MIT
+  license_family: MIT
+  run_exports: {}
+  size: 24791
+  timestamp: 1792622774790
+- conda: https://conda.anaconda.org/conda-forge/win-64/bzip2-1.0.8-h0ad9c76_10.conda
+  sha256: 04767466ee9227c9c57ab2c6503e0149177d34111c7418d2f420297acb1eb229
+  md5: c3301c058362f340100d91cd8be0393f
+  depends:
+  - ucrt >=10.0.20348.0
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  license: bzip2-1.0.6
+  license_family: BSD
+  run_exports:
+    weak:
+    - bzip2 >=1.0.8,<2.0a0
+  size: 55919
+  timestamp: 1785906343696
+- conda: https://conda.anaconda.org/conda-forge/win-64/cmake-4.5.1-hfcf3192_1.conda
+  sha256: 865ead7d3a7efc67f01a133aa43cb150f80098be178c5f876d7a2960d6451851
+  md5: da10c0fb1db8bba7eaa3fba1576d6e3d
+  depends:
+  - vc14_runtime >=14.44.35211
+  - ucrt >=10.0.20348.0
+  - liblzma >=5.8.3,<6.0a0
+  - libzlib >=1.3.2,<2.0a0
+  - libcurl >=8.23.0,<9.0a0
+  - libuv >=1.52.1,<2.0a0
+  - zstd >=1.6.0,<1.7.0a0
+  - bzip2 >=1.0.8,<2.0a0
+  - libexpat >=2.11.0,<3.0a0
+  license: BSD-3-Clause
+  license_family: BSD
+  run_exports: {}
+  size: 18657900
+  timestamp: 1795676823270
+- conda: https://conda.anaconda.org/conda-forge/win-64/cppcheck-2.23.0-py312hf0c8d01_0.conda
+  sha256: 6f6619dda65f61253258d06ff9e2bc5fae0322ecc77b83eb8029cfb594317d2a
+  md5: 3fc95485c1139df45cede8707dc5eacb
+  depends:
+  - pygments
+  - python
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35211
+  - ucrt >=10.0.20348.0
+  - pcre2 >=10.49,<10.50.0a0
+  - tinyxml2 >=11.0.0,<11.1.0a0
+  - python_abi 3.12.* *_cp312
+  license: GPL-3.0-or-later
+  license_family: GPL
+  run_exports: {}
+  size: 2580518
+  timestamp: 1797006091475
+- conda: https://conda.anaconda.org/conda-forge/win-64/cyclonedds-0.10.5-he909580_1.conda
+  sha256: c2273dec1ef531be816e7dafc1e0b3764d8d2a21ed37c9b191c8bda86d496121
+  md5: 6c3c635166f2608c0728850e920caafd
+  depends:
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35211
+  - ucrt >=10.0.20348.0
+  - openssl >=3.5.10,<4.0a0
+  license: EPL-2.0
+  run_exports:
+    weak:
+    - cyclonedds >=0.10.5,<0.11.0a0
+  size: 1080396
+  timestamp: 1798457207207
+- conda: https://conda.anaconda.org/conda-forge/win-64/fmt-12.1.0-h1ced75a_1.conda
+  sha256: 1d6d6f1bf284e50cf617ce9a6250e0bf70bd0d30b068568364d6b1852aad9466
+  md5: ca8fa0e01ed34bb161f4e8e86dfda22e
+  depends:
+  - ucrt >=10.0.20348.0
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  license: MIT
+  license_family: MIT
+  run_exports:
+    weak:
+    - fmt >=12.1.0,<12.2.0a0
+  size: 187511
+  timestamp: 1785915492086
+- conda: https://conda.anaconda.org/conda-forge/win-64/foonathan-memory-0.7.4-h5112557_1.conda
+  sha256: 4c421ff4a3d385c6e57237cfed13a8f7d209da87e5e62b147354626b69ce645c
+  md5: 1ebdb62079c64634b5140cdd44a62aa4
+  depends:
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  license: Zlib
+  run_exports:
+    weak:
+    - foonathan-memory >=0.7.4,<0.7.5.0a0
+  size: 208210
+  timestamp: 1779093120082
+- conda: https://conda.anaconda.org/conda-forge/win-64/gmock-1.18.0-h4f519af_1.conda
+  sha256: 7493d7e84a00b8b4dc0bec18b41ad9619f5abe332fafd70e3e8d7da5472ce562
+  md5: 98b238274cc3e4d4a90ad5610987e34b
+  depends:
+  - gtest ==1.18.0 h477610d_1
+  - gtest >=1.18.0,<1.18.1.0a0
+  license: BSD-3-Clause
+  license_family: BSD
+  run_exports: {}
+  size: 4989
+  timestamp: 1786419397659
+- conda: https://conda.anaconda.org/conda-forge/win-64/gtest-1.18.0-h477610d_1.conda
+  sha256: b13377ca438565267079e98cdb0cc96b80099309f05f8643dbf8643066f8007a
+  md5: 931a07f37b46fb3c4ad8d757c80cdbde
+  depends:
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  constrains:
+  - gmock ==1.18.0
+  license: BSD-3-Clause
+  license_family: BSD
+  run_exports:
+    weak:
+    - gtest >=1.18.0,<1.18.1.0a0
+  size: 550483
+  timestamp: 1786419397659
+- conda: https://conda.anaconda.org/conda-forge/win-64/icu-79.1-h5112557_0.conda
+  sha256: f5ffc5548ff51e7fb8949eca909b919ff465401f8d8a79f5fec1d11f9d27b832
+  md5: 43d97d03202776ff8cc7019ee3a90179
+  depends:
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  license: MIT
+  license_family: MIT
+  run_exports:
+    weak:
+    - icu >=79.1,<80.0a0
+  size: 16937940
+  timestamp: 1792691544982
+- conda: https://conda.anaconda.org/conda-forge/win-64/krb5-1.22.5-pl5321hc8d586f_2.conda
+  sha256: e7aecb1a9403f17a2f9bc2fa44ce119e956ad066fc5f230f99e4be9733d2d1dd
+  md5: 802a792ba29bb4375251ec194037de0f
+  depends:
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35211
+  - ucrt >=10.0.20348.0
+  - openssl >=3.5.10,<4.0a0
+  license: MIT
+  license_family: MIT
+  run_exports:
+    weak:
+    - krb5 >=1.22.5,<1.23.0a0
+  size: 861321
+  timestamp: 1798365141738
+- conda: https://conda.anaconda.org/conda-forge/win-64/libblas-3.11.0-12_h8455456_mkl.conda
+  build_number: 12
+  sha256: a117e7309c4f2875bb26030fddea63fd13274c8bc6c21a69594edc3b6818911d
+  md5: 6f197e5d13911bed4d3f441baee498cb
+  depends:
+  - mkl >=2026.1.0,<2027.0a0
+  constrains:
+  - blas 2.312   mkl
+  - libcblas   3.11.0   12*_mkl
+  - liblapack  3.11.0   12*_mkl
+  - liblapacke 3.11.0   12*_mkl
+  license: BSD-3-Clause
+  license_family: BSD
+  run_exports:
+    weak:
+    - libblas >=3.11.0,<4.0a0
+  size: 67033
+  timestamp: 1793822314966
+- conda: https://conda.anaconda.org/conda-forge/win-64/libcblas-3.11.0-12_h2a3cdd5_mkl.conda
+  build_number: 12
+  sha256: 503eff44c41bd9191be87ac75bd02ad2cf3e19a6e93ae61bd6fda3d21ef6326d
+  md5: 67a23d03967bdd9c470be8c231012890
+  depends:
+  - libblas 3.11.0 12_h8455456_mkl
+  constrains:
+  - blas 2.312   mkl
+  - liblapack  3.11.0   12*_mkl
+  - liblapacke 3.11.0   12*_mkl
+  license: BSD-3-Clause
+  license_family: BSD
+  run_exports:
+    weak:
+    - libcblas >=3.11.0,<4.0a0
+  size: 67586
+  timestamp: 1793822325150
+- conda: https://conda.anaconda.org/conda-forge/win-64/libcurl-8.24.0-hbbc124c_0.conda
+  sha256: f9c3bfd734192f0a85d3e9b44c57223df2c651729c147105790966bc51ad3451
+  md5: f363f0a7c5c4f9f0255801e207e61c3f
+  depends:
+  - krb5 >=1.22.3,<1.23.0a0
+  - libpsl >=0.23.1,<0.24.0a0
+  - libssh2 >=1.11.1,<2.0a0
+  - libzlib >=1.3.2,<2.0a0
+  - ucrt >=10.0.20348.0
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35211
+  license: curl
+  license_family: MIT
+  run_exports:
+    weak:
+    - libcurl >=8.24.0,<9.0a0
+  size: 428961
+  timestamp: 1796814137695
+- conda: https://conda.anaconda.org/conda-forge/win-64/libexpat-2.11.0-h5461014_0.conda
+  sha256: 3821f2020adeeb3f9f43d25a160f97f062b75406cc66e651af62620eaeccd53b
+  md5: 43d708327c448e8cf7299a92c7fbe96e
+  constrains:
+  - expat 2.11.0.*
+  license: MIT
+  license_family: MIT
+  run_exports: {}
+  size: 76121
+  timestamp: 1795647576641
+- conda: https://conda.anaconda.org/conda-forge/win-64/libffi-3.7.0-h3d046cb_1.conda
+  sha256: 613e8077c5cca5df7fe84ade7d5050301bee3c6c4c450ffe61d34a349ab4f11c
+  md5: ceb38b0ba900847d8da4289c3c8e5708
+  depends:
+  - ucrt >=10.0.20348.0
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  license: MIT
+  license_family: MIT
+  run_exports:
+    weak:
+    - libffi >=3.7.0,<3.8.0a0
+  size: 49992
+  timestamp: 1787753517346
+- conda: https://conda.anaconda.org/conda-forge/win-64/libglib-2.90.3-h7c262e9_0.conda
+  sha256: d56b35a83ff380de20073228c970ef8564540b4dcfdb67af3c561d0b557d155f
+  md5: 7a128b9bedc0fd039f617e65965a077e
+  depends:
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35211
+  - ucrt >=10.0.20348.0
+  - libzlib >=1.3.2,<2.0a0
+  - pcre2 >=10.49,<10.50.0a0
+  - libffi >=3.7.0,<3.8.0a0
+  - libiconv >=1.18,<2.0a0
+  - libintl >=0.22.5,<1.0a0
+  constrains:
+  - glib >2.66
+  license: LGPL-2.1-or-later
+  run_exports:
+    weak:
+    - libglib >=2.90.3,<3.0a0
+  size: 4597659
+  timestamp: 1797616119335
+- conda: https://conda.anaconda.org/conda-forge/win-64/libhwloc-2.15.0-default_hae90fe0_1001.conda
+  sha256: 240368b73a984a1812dab5f7964ed03304950ad97466cd7ee347df9cc707629d
+  md5: b679b0f76b152d40294fa4e43cabfd4a
+  depends:
+  - libwinpthread >=12.0.0.r4.gg4f2fc60ca
+  - libxml2
+  - libxml2-16 >=2.15.4
+  - ucrt >=10.0.20348.0
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  license: BSD-3-Clause
+  license_family: BSD
+  run_exports:
+    weak:
+    - libhwloc >=2.15.0,<2.15.1.0a0
+  size: 2417452
+  timestamp: 1790244291307
+- conda: https://conda.anaconda.org/conda-forge/win-64/libiceoryx-binding-c-2.95.8-h480d27c_5.conda
+  sha256: 4f84c2ed3b8a07b93e9e8fa09a5cc73de5c11907c8b8a3df3ce5aa647d937ba7
+  md5: 594a972b33a04e701ad5e3304fae9a83
+  depends:
+  - libiceoryx-hoofs ==2.95.8 h10852e2_5
+  - libiceoryx-posh ==2.95.8 he66a732_5
+  - libiceoryx-platform ==2.95.8 h477610d_5
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  license: Apache-2.0 AND MIT AND EPL-2.0
+  run_exports: {}
+  size: 110009
+  timestamp: 1788317817671
+- conda: https://conda.anaconda.org/conda-forge/win-64/libiceoryx-hoofs-2.95.8-h10852e2_5.conda
+  sha256: 7478fa6268b3756ca3079a54ce74954f57b7ccfd554ea4d8ae657de73b96330d
+  md5: d8361142d6f227288758b08a31853571
+  depends:
+  - libiceoryx-platform ==2.95.8 h477610d_5
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  license: Apache-2.0 AND MIT AND EPL-2.0
+  run_exports: {}
+  size: 233592
+  timestamp: 1788317817671
+- conda: https://conda.anaconda.org/conda-forge/win-64/libiceoryx-platform-2.95.8-h477610d_5.conda
+  sha256: 8f8812b4ecec9eb9ae3c60bf4bdc471259a53f763eae06a0685ca962f9fcb5ef
+  md5: 682bcc2f3ed9c22f744374fa3abfde88
+  depends:
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  license: Apache-2.0 AND MIT AND EPL-2.0
+  run_exports: {}
+  size: 68355
+  timestamp: 1788317817671
+- conda: https://conda.anaconda.org/conda-forge/win-64/libiceoryx-posh-2.95.8-he66a732_5.conda
+  sha256: 8c5e77c0ebbeaf884b35f4cc848c7933e277293937304cbf409a63ba10f44edf
+  md5: 3534cee6018158ffd82fdcf744c11579
+  depends:
+  - libiceoryx-hoofs ==2.95.8 h10852e2_5
+  - libiceoryx-platform ==2.95.8 h477610d_5
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  license: Apache-2.0 AND MIT AND EPL-2.0
+  run_exports: {}
+  size: 640114
+  timestamp: 1788317817671
+- conda: https://conda.anaconda.org/conda-forge/win-64/libiconv-1.18-hc1393d2_3.conda
+  sha256: 35e04e3ddac7720fc7c550a1c9f998604299d6a7bd1f3ec9b2825d825061daa2
+  md5: a8a2abdf0f901bc4779d9b7be0845921
+  depends:
+  - ucrt >=10.0.20348.0
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  license: LGPL-2.1-only
+  run_exports:
+    weak:
+    - libiconv >=1.18,<2.0a0
+  size: 694899
+  timestamp: 1787033851701
+- conda: https://conda.anaconda.org/conda-forge/win-64/libintl-0.22.5-h5728263_4.conda
+  sha256: 85b50be2209f3b8a873830ec9894477d260f4c7ba9540e65959f5812bf7219f8
+  md5: 36d6e0045173974521fabd42bd5033d6
+  depends:
+  - libiconv >=1.18,<2.0a0
+  license: LGPL-2.1-or-later
+  run_exports:
+    weak:
+    - libintl >=0.22.5,<1.0a0
+  size: 96669
+  timestamp: 1787841116808
+- conda: https://conda.anaconda.org/conda-forge/win-64/liblapack-3.11.0-12_hf9ab0e9_mkl.conda
+  build_number: 12
+  sha256: 0f349662d7641df1031978baae58fa2a24eadd6b219f5cca03e293baf1e12b3b
+  md5: 925341f86ad64c94f5dcefefae52e4a8
+  depends:
+  - libblas 3.11.0 12_h8455456_mkl
+  constrains:
+  - blas 2.312   mkl
+  - libcblas   3.11.0   12*_mkl
+  - liblapacke 3.11.0   12*_mkl
+  license: BSD-3-Clause
+  license_family: BSD
+  run_exports:
+    weak:
+    - liblapack >=3.11.0,<3.12.0a0
+  size: 79667
+  timestamp: 1793822332011
+- conda: https://conda.anaconda.org/conda-forge/win-64/liblzma-5.8.5-h6590445_0.conda
+  sha256: c8704a72b5f515d1d952fcc0b9ded8c1b525b67443dd3968c7b382aecede0345
+  md5: 6aa73ade8279a17e3dd962f45da03bc5
+  depends:
+  - ucrt >=10.0.20348.0
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35211
+  constrains:
+  - xz 5.8.5.*
+  license: 0BSD
+  run_exports:
+    weak:
+    - liblzma >=5.8.5,<6.0a0
+  size: 105727
+  timestamp: 1796411126671
+- conda: https://conda.anaconda.org/conda-forge/win-64/libpsl-0.23.3-h6a2ebfe_0.conda
+  sha256: e8231d56df5c9d273e8518e9e111379eca39f39774c416d7bca18a16e9596787
+  md5: a51fa708435025bde79b75d89f21011f
+  depends:
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35211
+  - ucrt >=10.0.20348.0
+  - icu >=79.1,<80.0a0
+  license: MIT
+  license_family: MIT
+  run_exports:
+    weak:
+    - libpsl >=0.23.3,<0.24.0a0
+  size: 73697
+  timestamp: 1797974374607
+- conda: https://conda.anaconda.org/conda-forge/win-64/libpython-3.12.16-hfb4101e_0_cpython.conda
+  sha256: dd208ae5026d15eb90763f6f41b26c502a52c66f77687fa7a8682b7ef33ffd5c
+  md5: 134d0d3f298ff8dde24757d46acfd71e
+  depends:
+  - ucrt >=10.0.20348.0
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  license: Python-2.0
+  run_exports: {}
+  size: 47258
+  timestamp: 1793014239570
+- conda: https://conda.anaconda.org/conda-forge/win-64/libsqlite-3.55.0-h6990d8e_100.conda
+  sha256: d54bb174f8366766280a1383561afb923c0053e9eb350d47ac72d670597fe66b
+  md5: b3069ab4e21032ce9107313cba4f6197
+  depends:
+  - ucrt >=10.0.20348.0
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35211
+  license: blessing
+  run_exports:
+    weak:
+    - libsqlite >=3.55.0,<4.0a0
+  size: 1355311
+  timestamp: 1796702206400
+- conda: https://conda.anaconda.org/conda-forge/win-64/libssh2-1.11.1-h7d29b90_3.conda
+  sha256: 39fecd90ac3ba723c9ee94d39de17d67ef013c1a99cd091f921beb716167331d
+  md5: 78d723a4935995fd92fcbb38ab21e51f
+  depends:
+  - libzlib >=1.3.2,<2.0a0
+  - openssl >=3.5.10,<4.0a0
+  - ucrt >=10.0.20348.0
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35211
+  license: BSD-3-Clause
+  license_family: BSD
+  run_exports:
+    weak:
+    - libssh2 >=1.11.1,<2.0a0
+  size: 300068
+  timestamp: 1796413736794
+- conda: https://conda.anaconda.org/conda-forge/win-64/libuv-1.52.1-h6a83c73_1.conda
+  sha256: 0d62467380061cd0fa4b27e579c805a95c7ef55a41ecb067de0c4d2d42490c66
+  md5: 4ccef39545e98553cc900ea557dff085
+  depends:
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  license: MIT
+  license_family: MIT
+  run_exports:
+    weak:
+    - libuv >=1.52.1,<2.0a0
+  size: 331195
+  timestamp: 1785914602690
+- conda: https://conda.anaconda.org/conda-forge/win-64/libwinpthread-12.0.0.r688.g6b2176247.1-h57928b3_0.conda
+  sha256: bab5558663cb0e964988b859abd69d0f2380b6ea9f140495ab543e51af13635d
+  md5: a1b8ebbb78e979c42b2bdd97ad7756e0
+  constrains:
+  - msys2-conda-epoch <0.0a0
+  - pthreads-win32 <0.0a0
+  license: MIT
+  license_family: MIT
+  run_exports: {}
+  size: 34475
+  timestamp: 1793054490651
+- conda: https://conda.anaconda.org/conda-forge/win-64/libxml2-16-2.15.4-hff74698_2.conda
+  sha256: 644c4dacc70fdeba91fb073789d9efbcdb2442d389c0489764f0dede226a8849
+  md5: a461fbcddf1402c4329c068c92fd5c1b
+  depends:
+  - icu >=79.1,<80.0a0
+  - libiconv >=1.18,<2.0a0
+  - liblzma >=5.8.3,<6.0a0
+  - libzlib >=1.3.2,<2.0a0
+  - ucrt >=10.0.20348.0
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35211
+  constrains:
+  - libxml2 2.15.4
+  license: MIT
+  license_family: MIT
+  run_exports: {}
+  size: 515719
+  timestamp: 1795746002669
+- conda: https://conda.anaconda.org/conda-forge/win-64/libxml2-2.15.4-hf08daa0_2.conda
+  sha256: 0679c5b2c00c2f11ce416de0e88a4bfb5a9f8a511cff30d9d33d442b3d55cea9
+  md5: 63e10a4ca6a450da947027c5381f9c61
+  depends:
+  - icu >=79.1,<80.0a0
+  - libiconv >=1.18,<2.0a0
+  - liblzma >=5.8.3,<6.0a0
+  - libxml2-16 2.15.4 hff74698_2
+  - libzlib >=1.3.2,<2.0a0
+  - ucrt >=10.0.20348.0
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35211
+  license: MIT
+  license_family: MIT
+  run_exports:
+    weak:
+    - libxml2
+    - libxml2-16 >=2.15.4
+  size: 43654
+  timestamp: 1795746007087
+- conda: https://conda.anaconda.org/conda-forge/win-64/libzlib-1.3.2-h6590445_4.conda
+  sha256: 49fabae8c6e54e79121eebd0e627f564c6680ae7b7c8bf8c49a604f3002a8a42
+  md5: 8ac6533c1bc11ffeb68c4d821b2ff8c9
+  depends:
+  - ucrt >=10.0.20348.0
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35211
+  constrains:
+  - zlib 1.3.2 *_4
+  license: Zlib
+  license_family: Other
+  run_exports:
+    weak:
+    - libzlib >=1.3.2,<2.0a0
+  size: 58893
+  timestamp: 1796315843908
+- conda: https://conda.anaconda.org/conda-forge/win-64/llvm-openmp-23.1.7-ha52be66_0.conda
+  sha256: 1061b2e62b871b6b4849ec434ebd0f51381a399bf74ee83af57cefd4acd947a5
+  md5: d6647de1c0afa19395ebd5b1bb2170b3
+  constrains:
+  - intel-openmp <0.0a0
+  - openmp 23.1.7|23.1.7.*
+  license: Apache-2.0 WITH LLVM-exception
+  license_family: APACHE
+  run_exports:
+    strong:
+    - llvm-openmp >=23.1.7
+  size: 344708
+  timestamp: 1796203239246
+- conda: https://conda.anaconda.org/conda-forge/win-64/mkl-2026.3.0-h5461014_544.conda
+  sha256: e6db5407b92577d72fb90c593eb7e396cd1c4117c2eba6d5b4fbbc724eb7fd40
+  md5: 71723ca99d059a8157e7f45e9f198f80
+  depends:
+  - llvm-openmp >=23.1.7
+  - tbb >=2023.2.0
+  - ucrt >=10.0.20348.0
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35211
+  license: LicenseRef-IntelSimplifiedSoftwareOct2022
+  license_family: Proprietary
+  run_exports: {}
+  size: 116283737
+  timestamp: 1797931340831
+- conda: https://conda.anaconda.org/conda-forge/win-64/numpy-2.5.5-py312ha3f287d_1.conda
+  sha256: 677c8cfe1d4ffe7e8d2d397175f62dfdeabda8950ae6fa19596173315570b6e2
+  md5: 3508097f3b7f7aea26abbe6fc35f7240
+  depends:
+  - python
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - python_abi 3.12.* *_cp312
+  - libblas >=3.9.0,<4.0a0
+  - liblapack >=3.9.0,<4.0a0
+  - libcblas >=3.9.0,<4.0a0
+  constrains:
+  - numpy-base <0a0
+  license: BSD-3-Clause
+  license_family: BSD
+  run_exports:
+    weak:
+    - numpy >=1.25,<3
+  size: 7384716
+  timestamp: 1794816435552
+- conda: https://conda.anaconda.org/conda-forge/win-64/openssl-3.6.5-hf411b9b_0.conda
+  sha256: bc44625e0c6d83f3e02b5f6adc01e0e3ca7001d3d94e24959591a57f5a011b9a
+  md5: f002ec2237836867bfd3d1299a6005da
+  depends:
+  - ca-certificates
+  - ucrt >=10.0.20348.0
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  license: Apache-2.0
+  license_family: Apache
+  run_exports:
+    weak:
+    - openssl >=3.6.5,<4.0a0
+  size: 9402647
+  timestamp: 1791099870810
+- conda: https://conda.anaconda.org/conda-forge/win-64/pcre2-10.49-h8466c1e_0.conda
+  sha256: 78f6df5c499f668989dc8967c6ab24af3e2529d0bf53ce983c7a8d713c39239f
+  md5: f084605773c5900f9f44b65ddaa086c0
+  depends:
+  - bzip2 >=1.0.8,<2.0a0
+  - libzlib >=1.3.2,<2.0a0
+  - ucrt >=10.0.20348.0
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  license: BSD-3-Clause
+  license_family: BSD
+  run_exports:
+    weak:
+    - pcre2 >=10.49,<10.50.0a0
+  size: 1008282
+  timestamp: 1793902594273
+- conda: https://conda.anaconda.org/conda-forge/win-64/pkg-config-0.29.2-hffdb5b9_1013.conda
+  sha256: b6c2a3c7b6b2726ced43946f2798eabfe50333144ce8195f1e7558d24c139298
+  md5: 18cf69296cccd94d6921016bdf346c24
+  depends:
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - libglib >=2.88.3,<3.0a0
+  license: GPL-2.0-or-later
+  license_family: GPL
+  run_exports: {}
+  size: 37998
+  timestamp: 1788677380581
+- conda: https://conda.anaconda.org/conda-forge/win-64/psutil-7.2.2-py312he5662c2_4.conda
+  sha256: 25f17de836fc1d26cbe447c74683ecc80c2028633cc7f61eb1540243d62518b4
+  md5: 677f777f092a97da56c3045b444fc282
+  depends:
+  - python
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - python_abi 3.12.* *_cp312
+  license: BSD-3-Clause
+  license_family: BSD
+  run_exports: {}
+  size: 242933
+  timestamp: 1794808643033
+- conda: https://conda.anaconda.org/conda-forge/win-64/python-3.12.16-hb12b558_0_cpython.conda
+  sha256: c51326f96259254d1f977d131b3bd9a366021f4c96cd3724e9c74ec56fc4983e
+  md5: bff3704491215f1058d97c08f80da001
+  depends:
+  - bzip2 >=1.0.8,<2.0a0
+  - libexpat >=2.8.5,<3.0a0
+  - libffi >=3.7.0,<3.8.0a0
+  - liblzma >=5.8.3,<6.0a0
+  - libpython 3.12.16 hfb4101e_0_cpython
+  - libsqlite >=3.54.1,<4.0a0
+  - libzlib >=1.3.2,<2.0a0
+  - openssl >=3.5.9,<4.0a0
+  - tk >=8.6.13,<8.7.0a0
+  - tzdata
+  - ucrt >=10.0.20348.0
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  constrains:
+  - python_abi 3.12.* *_cp312
+  license: Python-2.0
+  run_exports:
+    weak:
+    - python_abi 3.12.* *_cp312
+    noarch:
+    - python
+  size: 15868346
+  timestamp: 1793014290652
+- conda: https://conda.anaconda.org/conda-forge/win-64/pyyaml-6.0.5-py312h86e620d_0.conda
+  sha256: ed71262281686466340481c15ce4f657e46ab63a2dc75968d22bdf743dfdb037
+  md5: e9909cafee6e51f13e54deb9d4721f13
+  depends:
+  - python
+  - yaml
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35211
+  - ucrt >=10.0.20348.0
+  - python_abi 3.12.* *_cp312
+  - yaml >=0.2.7,<0.3.0a0
+  license: MIT
+  license_family: MIT
+  run_exports: {}
+  size: 199918
+  timestamp: 1797340383665
+- conda: https://conda.anaconda.org/conda-forge/win-64/spdlog-1.17.0-hd227c35_2.conda
+  sha256: bd14e9166389be0c654e724e16290772b65745aee8d8bb8bacc65d3179330387
+  md5: 0d1e29b811d1fea9ba0fe8c869fa5e96
+  depends:
+  - fmt >=12.1.0,<12.2.0a0
+  - ucrt >=10.0.20348.0
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  license: MIT
+  license_family: MIT
+  run_exports:
+    weak:
+    - spdlog >=1.17.0,<1.18.0a0
+  size: 174998
+  timestamp: 1785924400857
+- conda: https://conda.anaconda.org/conda-forge/win-64/tbb-2023.2.0-hdd624b6_0.conda
+  sha256: 9942aa1c88b823753e50d24ef3c860ef13a90ac67e66f6fa5b5eb07c702d9bc6
+  md5: 5cfb003378f08df9cb7fe5b6372af11e
+  depends:
+  - libhwloc >=2.15.0,<2.15.1.0a0
+  - tcm 1.6.0 hdd624b6_0
+  - ucrt >=10.0.20348.0
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  license: Apache-2.0
+  license_family: APACHE
+  run_exports: {}
+  size: 163081
+  timestamp: 1795194830911
+- conda: https://conda.anaconda.org/conda-forge/win-64/tcm-1.6.0-hdd624b6_0.conda
+  sha256: ffda49aa5fd28059ada2eb12699098186ba105c6b590fd89052b8fe271c47fef
+  md5: ca64cdb067b5845d0768b2fbc82e9561
+  depends:
+  - libhwloc >=2.15.0,<2.15.1.0a0
+  - ucrt >=10.0.20348.0
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  license: Apache-2.0 WITH LLVM-exception
+  license_family: APACHE
+  run_exports: {}
+  size: 58727
+  timestamp: 1795194790824
+- conda: https://conda.anaconda.org/conda-forge/win-64/tinyxml2-11.0.0-h5112557_1.conda
+  sha256: aace0c0c0dbcd2b0a028ba06573878d6a852228c70d3031e3c035cf9e066b020
+  md5: ca4db58a2d84895956bba15dfb02e92c
+  depends:
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  license: Zlib
+  run_exports:
+    weak:
+    - tinyxml2 >=11.0.0,<11.1.0a0
+  size: 76850
+  timestamp: 1789420970029
+- conda: https://conda.anaconda.org/conda-forge/win-64/tk-8.6.13-h967ab96_4.conda
+  sha256: f19618a3a82cc483dacf1c70a30367ee7b0c7e71b90f1f80e14feff44fbd3688
+  md5: dd9eb33c99d352b6356f86964d6040f7
+  depends:
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  license: TCL
+  run_exports:
+    weak:
+    - tk >=8.6.13,<8.7.0a0
+  size: 3782376
+  timestamp: 1787272860855
+- conda: https://conda.anaconda.org/conda-forge/win-64/ucrt-10.0.28000.0-h57928b3_0.conda
+  sha256: 46c94185993682f9173d51757b10e4d1856b5c32bc9e4fc77f6be5bba9a14e77
+  md5: f7eae9950f06afeeb0c2429efd1722f1
+  constrains:
+  - vc14_runtime >=14.29.30037
+  - vs2015_runtime >=14.29.30037
+  license: LicenseRef-MicrosoftWindowsSDK10
+  run_exports: {}
+  size: 682593
+  timestamp: 1796887487019
+- conda: https://conda.anaconda.org/conda-forge/win-64/uncrustify-0.84.0-he7359fe_0.conda
+  sha256: 8a37bd595a793b92668ec934d73b514ea49f12d459a4d03e4cbfb2b7a3b8ae55
+  md5: 945c0701b57837db33c68f527956c3b9
+  depends:
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35211
+  - ucrt >=10.0.20348.0
+  license: GPL-2.0-only
+  license_family: GPL
+  run_exports: {}
+  size: 615386
+  timestamp: 1795946265459
+- conda: https://conda.anaconda.org/conda-forge/win-64/vc-14.5-h17caf24_46.conda
+  sha256: 791a1c2304b9bf130e83e9a2bf623271453d4d1ad3add64aeef573cca9664245
+  md5: 27d9610abc5e8d10949e49a1bf44aaaf
+  depends:
+  - vc14_runtime >=14.52.37029
+  license: BSD-3-Clause
+  license_family: BSD
+  run_exports: {}
+  size: 18571
+  timestamp: 1796652449493
+- conda: https://conda.anaconda.org/conda-forge/win-64/vc14_runtime-14.52.37029-h0e191be_46.conda
+  sha256: 8291fefd950b3cab8770327ce3db243bb9c6cbe9a4fb9e635dd260bb2bb514d7
+  md5: ce61e3f8276934f754a24acde106c2e2
+  depends:
+  - vcomp14 ==14.52.37029 h54d7a3b_46
+  - ucrt >=10.0.20348.0
+  constrains:
+  - vs2015_runtime 14.52.37029.* *_46
+  license: LicenseRef-MicrosoftVisualCpp2015-2022Runtime
+  run_exports: {}
+  size: 836967
+  timestamp: 1796652449493
+- conda: https://conda.anaconda.org/conda-forge/win-64/vcomp14-14.52.37029-h54d7a3b_46.conda
+  sha256: a4f93f374563607c7411bd1538e49bcfee42f82fb07bfd7891cb692937aafff8
+  md5: edcb60da10393abf21ec1e0f215615d7
+  depends:
+  - ucrt >=10.0.20348.0
+  constrains:
+  - vs2015_runtime 14.52.37029.* *_46
+  license: LicenseRef-MicrosoftVisualCpp2015-2022Runtime
+  run_exports:
+    strong:
+    - vcomp14 >=14.52.37029
+  size: 167036
+  timestamp: 1796652449493
+- conda: https://conda.anaconda.org/conda-forge/win-64/yaml-0.2.7-h7a3f0e1_0.conda
+  sha256: 0f6245b75da86ad79924a4189c0588852a8a1c124f6b579cb7483c1496780d1e
+  md5: 42f57087b6e28c9299e6ae1b62f63833
+  depends:
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  license: MIT
+  license_family: MIT
+  run_exports:
+    weak:
+    - yaml >=0.2.7,<0.3.0a0
+  size: 64284
+  timestamp: 1795512010233
+- conda: https://conda.anaconda.org/conda-forge/win-64/yaml-cpp-0.8.0-h5112557_1.conda
+  sha256: 643e9f439d6446c28e85f30b089e0fafbc937e57b7443f9e66d1dc2ef6bce6ff
+  md5: 04e7e743edaa756d863aaa3bf6c89aad
+  depends:
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  license: MIT
+  license_family: MIT
+  run_exports:
+    weak:
+    - yaml-cpp >=0.8.0,<0.9.0a0
+  size: 150033
+  timestamp: 1785924043282
+- conda: https://conda.anaconda.org/conda-forge/win-64/zstd-1.6.0-h49982e4_0.conda
+  sha256: 695ba7625e42c1daf7d8bc1182ffa323c3792c56bda054bf29a2a4536b40b039
+  md5: 2f901be419f3acb52116ad17469c9682
+  depends:
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - libzlib >=1.3.2,<2.0a0
+  license: BSD-3-Clause
+  license_family: BSD
+  run_exports:
+    weak:
+    - zstd >=1.6.0,<1.7.0a0
+  size: 368181
+  timestamp: 1795494307922
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros-jazzy-rclpy-7.1.12-h9490d1a_25.conda
+  sha256: befde9d25aa7d8f0e5607edec4d633302d7ed6cca0c8308384bcf0871de19310
+  md5: c7d61643caac5085eafac7fa691f361c
+  depends:
+  - ros2-rclpy ==7.1.12
+  size: 1992
+  timestamp: 1791453101503
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros-jazzy-rmw-fastrtps-cpp-8.4.4-h9490d1a_25.conda
+  sha256: 3afd340c340fdb1ba8cd9b15e845d2b575f07b71ec296ae98c7669b58feeea45
+  md5: f54798e293d6b2fa412bbdaaae6d644e
+  depends:
+  - ros2-rmw-fastrtps-cpp ==8.4.4
+  size: 2035
+  timestamp: 1791452390245
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros-jazzy-ros2node-0.32.13-h9490d1a_25.conda
+  sha256: 601711e2d2d5d741ff963473e344771b65503a948b7c336a60852ef987418cb7
+  md5: 7dc4b3a1e678d440345273d930f06642
+  depends:
+  - ros2-ros2node ==0.32.13
+  size: 2012
+  timestamp: 1791457967265
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros-jazzy-ros2run-0.32.13-h9490d1a_25.conda
+  sha256: cdf1fe120d81fc32399d9e094c41c8ca25ca3080c08e56a95acaceb7b12c9ffd
+  md5: a177e3c145f382a6463da69d3e84840a
+  depends:
+  - ros2-ros2run ==0.32.13
+  size: 1999
+  timestamp: 1791462518082
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros-jazzy-ros2topic-0.32.13-h9490d1a_25.conda
+  sha256: 9ad332a50c576b5b134abeff8d99e346ee4cd745c0de8b5b727d48c709833256
+  md5: dca304973b9289da1aa386bfaff701ec
+  depends:
+  - ros2-ros2topic ==0.32.13
+  size: 2015
+  timestamp: 1791457966520
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros-jazzy-std-msgs-5.3.8-h9490d1a_25.conda
+  sha256: 85066233e537c69334f1be4c35a40c92c1a3367e2c06bfb39e7d1b03aad1a2b8
+  md5: ac11ca3a89134b2bdc1b45f73cca25d3
+  depends:
+  - ros2-std-msgs ==5.3.8
+  size: 1999
+  timestamp: 1791454442393
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-action-msgs-2.0.4-np2py312hdd89193_25.conda
+  sha256: ca01aa75fdbe77ac74de2bda55c91d2c9d39af5fd31e5464356787b71011c5b9
+  md5: 1b4ccd24b9d3231692efa190f2358d77
+  depends:
+  - python
+  - ros2-builtin-interfaces
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - ros2-rosidl-core-runtime
+  - ros2-service-msgs
+  - ros2-unique-identifier-msgs
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - python_abi 3.12.* *_cp312
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - numpy >=1.25,<3
+  license: Apache-2.0
+  size: 157463
+  timestamp: 1791448441691
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-2.5.6-np2py312hdd89193_25.conda
+  sha256: a6c44820c01c2ee3e5a6700bf1df9ca006028654202fff6050edf32ad61843ca
+  md5: 2b2a67c6f1ac9dae367b545d98abbec1
+  depends:
+  - python
+  - ros2-ament-cmake-core
+  - ros2-ament-cmake-export-definitions
+  - ros2-ament-cmake-export-dependencies
+  - ros2-ament-cmake-export-include-directories
+  - ros2-ament-cmake-export-interfaces
+  - ros2-ament-cmake-export-libraries
+  - ros2-ament-cmake-export-link-flags
+  - ros2-ament-cmake-export-targets
+  - ros2-ament-cmake-gen-version-h
+  - ros2-ament-cmake-libraries
+  - ros2-ament-cmake-python
+  - ros2-ament-cmake-target-dependencies
+  - ros2-ament-cmake-test
+  - ros2-ament-cmake-version
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - cmake
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - numpy >=1.25,<3
+  - python_abi 3.12.* *_cp312
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  license: Apache-2.0
+  size: 20707
+  timestamp: 1791431471762
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-core-2.5.6-np2py312hdd89193_25.conda
+  sha256: 1360ed69d14d05f58701b742b39ec07a9ed36b157b1a3e684633467fff4d493f
+  md5: 12924e9d539a3df1c9074e42a12fe5a7
+  depends:
+  - catkin_pkg
+  - python
+  - ros2-ament-package
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - cmake
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - python_abi 3.12.* *_cp312
+  license: Apache-2.0
+  size: 42463
+  timestamp: 1791427677643
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-cppcheck-0.17.5-np2py312hdd89193_25.conda
+  sha256: e3e39504e78a04a9824119a586171d706f9c2a47229cf371eea521abf06b60ad
+  md5: 6935ef8b8214cd977aeb5ee3dff68afb
+  depends:
+  - python
+  - ros2-ament-cmake-core
+  - ros2-ament-cmake-test
+  - ros2-ament-cppcheck
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - python_abi 3.12.* *_cp312
+  license: Apache-2.0
+  size: 21922
+  timestamp: 1791436341389
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-cpplint-0.17.5-np2py312hdd89193_25.conda
+  sha256: 4551ac8d9f1852bbc7fea8cc6d4353d1a326df1cf6f34498c8db50fc034adfe2
+  md5: 1e73110d62312d7014a17b32df1b6a9c
+  depends:
+  - python
+  - ros2-ament-cmake-test
+  - ros2-ament-cpplint
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - python_abi 3.12.* *_cp312
+  license: Apache-2.0
+  size: 20820
+  timestamp: 1791436274101
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-export-definitions-2.5.6-np2py312hdd89193_25.conda
+  sha256: 1ca1cd7a68a4af11a8ff21e053a73095e92612e883002a5fd3d68ff37c602164
+  md5: bbda7e9f1c526798e250a37ec9b118b5
+  depends:
+  - python
+  - ros2-ament-cmake-core
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - python_abi 3.12.* *_cp312
+  - numpy >=1.25,<3
+  license: Apache-2.0
+  size: 19548
+  timestamp: 1791428115105
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-export-dependencies-2.5.6-np2py312hdd89193_25.conda
+  sha256: 4e595da6680506638ae43ee4b0f8627de73a8b7f19ef7bd50ba3fb5e9e65e17b
+  md5: 52349e2be2f33e02cc2c2119f93159d5
+  depends:
+  - python
+  - ros2-ament-cmake-core
+  - ros2-ament-cmake-libraries
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - python_abi 3.12.* *_cp312
+  - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  license: Apache-2.0
+  size: 20538
+  timestamp: 1791428858741
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-export-include-directories-2.5.6-np2py312hdd89193_25.conda
+  sha256: d482caf8ea8743de3815f95858f53f080f2d68e1de0ce9f44f835d758d276305
+  md5: dec3eff8d1b0395c2c23484c53238c01
+  depends:
+  - python
+  - ros2-ament-cmake-core
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - python_abi 3.12.* *_cp312
+  license: Apache-2.0
+  size: 19977
+  timestamp: 1791428089257
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-export-interfaces-2.5.6-np2py312hdd89193_25.conda
+  sha256: c37082dfac88af7bbbbc6824089b91c53976de058675d5e0fb30b63e7c28d196
+  md5: 1f045431d6ba9d223f4f80f0376ecc6e
+  depends:
+  - python
+  - ros2-ament-cmake-core
+  - ros2-ament-cmake-export-libraries
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - python_abi 3.12.* *_cp312
+  - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  license: Apache-2.0
+  size: 20146
+  timestamp: 1791429014018
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-export-libraries-2.5.6-np2py312hdd89193_25.conda
+  sha256: 1c3be4cc1f35c36b03a26c2aaff30e6fa9a52bc0aec32e2d09a4be96e558ce53
+  md5: 701803d114bdef25d3390a7c9f1d7e56
+  depends:
+  - python
+  - ros2-ament-cmake-core
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - numpy >=1.25,<3
+  - python_abi 3.12.* *_cp312
+  license: Apache-2.0
+  size: 21505
+  timestamp: 1791428019351
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-export-link-flags-2.5.6-np2py312hdd89193_25.conda
+  sha256: fb32aed746621a9558f6d1a5860605abe448af6176f62b9cce45e115465ba3b6
+  md5: 74ac41101acccfc3f8e3fdcacd361787
+  depends:
+  - python
+  - ros2-ament-cmake-core
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - python_abi 3.12.* *_cp312
+  - numpy >=1.25,<3
+  license: Apache-2.0
+  size: 19473
+  timestamp: 1791428066261
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-export-targets-2.5.6-np2py312hdd89193_25.conda
+  sha256: 4d5650534d616b7e9f1f07975b685ae2bd2fb66d6ed7424a822eaf7d0e2ada24
+  md5: 3b272248d7e6aa5b9cb56c8086957b13
+  depends:
+  - python
+  - ros2-ament-cmake-core
+  - ros2-ament-cmake-export-libraries
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - python_abi 3.12.* *_cp312
+  license: Apache-2.0
+  size: 20294
+  timestamp: 1791428957005
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-flake8-0.17.5-np2py312hdd89193_25.conda
+  sha256: bd82c743b78c21a9f1c8447e66057fcdd7d0246e6c87b303620b3f2051347289
+  md5: e47a82071d33b2a21fea42e91e608ba5
+  depends:
+  - python
+  - ros2-ament-cmake-test
+  - ros2-ament-flake8
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - numpy >=1.25,<3
+  - python_abi 3.12.* *_cp312
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  license: Apache-2.0
+  size: 21890
+  timestamp: 1791436203856
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-gen-version-h-2.5.6-np2py312hdd89193_25.conda
+  sha256: 7b260c3b5f05e8fb61f962f4df3ebb2b11d8113c963aedec9a1ac17b8a073461
+  md5: a5d2bcfca652b8e602a91c1d0d2f3612
+  depends:
+  - python
+  - ros2-ament-cmake-core
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - python_abi 3.12.* *_cp312
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - numpy >=1.25,<3
+  license: Apache-2.0
+  size: 22294
+  timestamp: 1791430802517
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-gmock-2.5.6-np2py312hdd89193_25.conda
+  sha256: ac17fcd8c8e2921c196071faac6ef863db8dc049a53e66b88c4ecc1c9bfe78c2
+  md5: 79fa35b348e596eea28b83d80727b920
+  depends:
+  - gmock
+  - python
+  - ros2-ament-cmake-gtest
+  - ros2-ament-cmake-test
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-gmock-vendor
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - python_abi 3.12.* *_cp312
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - numpy >=1.25,<3
+  license: Apache-2.0
+  size: 22420
+  timestamp: 1791430859832
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-gtest-2.5.6-np2py312hdd89193_25.conda
+  sha256: 6e3d9cc97fa617a64ba8a10e7fc3497358e4316fbe616bbd94065a39a04f4a63
+  md5: 2c17bda6fe9500781b3e326f90a00f50
+  depends:
+  - gtest
+  - python
+  - ros2-ament-cmake-test
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-gtest-vendor
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - numpy >=1.25,<3
+  - python_abi 3.12.* *_cp312
+  - gtest >=1.18.0,<1.18.1.0a0
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  license: Apache-2.0
+  size: 22181
+  timestamp: 1791430100795
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-include-directories-2.5.6-np2py312hdd89193_25.conda
+  sha256: a8fb4d406242432a191f5fd18f5919f3c1ada490996ff95ab51d69aceece6368
+  md5: 90a060d4e931cce5a22df90499668376
+  depends:
+  - python
+  - ros2-ament-cmake-core
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - python_abi 3.12.* *_cp312
+  license: Apache-2.0
+  size: 19475
+  timestamp: 1791427996816
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-libraries-2.5.6-np2py312hdd89193_25.conda
+  sha256: 59d7e8120cdfa3812bf940a8e826444eca4db16054ce8d4d829c7a38cd98a13d
+  md5: 1f768af55128c65d0257faa962177404
+  depends:
+  - python
+  - ros2-ament-cmake-core
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - numpy >=1.25,<3
+  - python_abi 3.12.* *_cp312
+  license: Apache-2.0
+  size: 19112
+  timestamp: 1791427976142
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-pep257-0.17.5-np2py312hdd89193_25.conda
+  sha256: ff6156cfee13eea18a16d99625cd55c81a9819a29b39ccb311fde1a62de08c9d
+  md5: 06faea7e1c25e5a0115bba01615bd1f9
+  depends:
+  - python
+  - ros2-ament-cmake-test
+  - ros2-ament-pep257
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - python_abi 3.12.* *_cp312
+  - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  license: Apache-2.0
+  size: 20646
+  timestamp: 1791436131519
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-pytest-2.5.6-np2py312hdd89193_25.conda
+  sha256: 3a87d54578ee0bc5a7041165e67ad886d8dc3f782bfa705d9311f24f28c5d287
+  md5: 1824659df3cd391450b43cd784ed66f8
+  depends:
+  - pytest
+  - python
+  - ros2-ament-cmake-core
+  - ros2-ament-cmake-test
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - python_abi 3.12.* *_cp312
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - numpy >=1.25,<3
+  license: Apache-2.0
+  size: 22388
+  timestamp: 1791430250420
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-python-2.5.6-np2py312hdd89193_25.conda
+  sha256: 54749d337729c13bc86c56af04ed0994aeac490847ee41d12e33fc218a4df3a4
+  md5: a450cb050520be8010ecc5a0369419e3
+  depends:
+  - python
+  - ros2-ament-cmake-core
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - python_abi 3.12.* *_cp312
+  - numpy >=1.25,<3
+  license: Apache-2.0
+  size: 22534
+  timestamp: 1791427928517
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-ros-0.12.2-np2py312hdd89193_25.conda
+  sha256: e83f074cf6175b71a9227178579b012aa81a667861089283268ceb80ceeefa8d
+  md5: b75e1ecf1fcdefe6db345ecd56e8efb1
+  depends:
+  - python
+  - ros2-ament-cmake
+  - ros2-ament-cmake-gmock
+  - ros2-ament-cmake-gtest
+  - ros2-ament-cmake-pytest
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-domain-coordinator
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - python_abi 3.12.* *_cp312
+  license: Apache-2.0
+  size: 28650
+  timestamp: 1791438242537
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-target-dependencies-2.5.6-np2py312hdd89193_25.conda
+  sha256: 61d4928ac5a74c8ad0504477541b5cba805cfb2150cc3056781e67bc3d264de8
+  md5: 6f5b08aad1a239d08b5d01ea9e047599
+  depends:
+  - python
+  - ros2-ament-cmake-core
+  - ros2-ament-cmake-include-directories
+  - ros2-ament-cmake-libraries
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - python_abi 3.12.* *_cp312
+  - numpy >=1.25,<3
+  license: Apache-2.0
+  size: 21181
+  timestamp: 1791428911349
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-test-2.5.6-np2py312hdd89193_25.conda
+  sha256: daa2e1b7aa67386b19c8126cc040fa5027afed7df02cb0c0006cdf82177be968
+  md5: 19fa86d63fa8ef6bd0ca2e2f047c16b2
+  depends:
+  - python
+  - ros2-ament-cmake-core
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - python_abi 3.12.* *_cp312
+  - numpy >=1.25,<3
+  license: Apache-2.0
+  size: 33684
+  timestamp: 1791428783011
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-uncrustify-0.17.5-np2py312hdd89193_25.conda
+  sha256: ad465fe4a011ce972a5aab324515a7e086a46ec1548fc38885aef0b44ee96802
+  md5: 3722e2b0c93ba375b836c8bfb0184d48
+  depends:
+  - python
+  - ros2-ament-cmake-test
+  - ros2-ament-uncrustify
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - python_abi 3.12.* *_cp312
+  - numpy >=1.25,<3
+  license: Apache-2.0
+  size: 21198
+  timestamp: 1791436056326
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cmake-version-2.5.6-np2py312hdd89193_25.conda
+  sha256: bbe3693afb8b3d0adfa7a25fee6c3a2990f9efcb84778fb2083751e20faf920b
+  md5: a0cda4c13635142a4579ac6eccf4be09
+  depends:
+  - python
+  - ros2-ament-cmake-core
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - python_abi 3.12.* *_cp312
+  license: Apache-2.0
+  size: 19334
+  timestamp: 1791428041920
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-copyright-0.17.5-np2py312hdd89193_25.conda
+  sha256: 260e26ca51c01313b988ecfa73c11b6d28673940ba8d4218620daf03f5969069
+  md5: bef9012f0bb4b62d6dda6dc74a65a2cc
+  depends:
+  - importlib-metadata
+  - python
+  - ros2-ament-lint
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - numpy >=1.25,<3
+  - python_abi 3.12.* *_cp312
+  license: Apache-2.0
+  size: 71061
+  timestamp: 1791430690664
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cppcheck-0.17.5-np2py312hdd89193_25.conda
+  sha256: 900301a408492ec84375dfb20fee9ab98c13485abb68cee6f405e37f277a5da0
+  md5: 4f2c3543d51ae307c3d1bf59dc023439
+  depends:
+  - cppcheck
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - python_abi 3.12.* *_cp312
+  - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  license: Apache-2.0
+  size: 35531
+  timestamp: 1791431625889
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-cpplint-0.17.5-np2py312hdd89193_25.conda
+  sha256: 059139f2761237e20ee04fcb89a589111aa1e8de588eedc9da3c4ef220fac277
+  md5: 794b0ce06eb6055126ab3c96a1326317
+  depends:
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - python_abi 3.12.* *_cp312
+  - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  license: Apache-2.0 OR BSD-3-Clause
+  size: 178312
+  timestamp: 1791431581423
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-flake8-0.17.5-np2py312hdd89193_25.conda
+  sha256: 57adddb06f66b0fb475263de457e3763597b9a47b159b11e5deafb355587f141
+  md5: 972eefbfd4615af9d587fd517c3d1c5b
+  depends:
+  - flake8
+  - flake8-builtins
+  - flake8-comprehensions
+  - flake8-docstrings
+  - flake8-import-order
+  - flake8-quotes
+  - python
+  - ros2-ament-lint
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - python_abi 3.12.* *_cp312
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - numpy >=1.25,<3
+  license: Apache-2.0
+  size: 33968
+  timestamp: 1791428695245
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-index-cpp-1.8.4-np2py312hdd89193_25.conda
+  sha256: 22224f8568fe117b042a69f3005a03c2052b3eb425fe7126144c86d65c44c53f
+  md5: 85f64602dad24ad2a4e2211df856aeff
+  depends:
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - numpy >=1.25,<3
+  - python_abi 3.12.* *_cp312
+  license: Apache-2.0
+  size: 59617
+  timestamp: 1791439006442
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-index-python-1.8.4-np2py312hdd89193_25.conda
+  sha256: 3cd94cf5aa98a8cf42c1f32517a338fbb586404954c371716f940ae4d6e9eff9
+  md5: a75f9860592b4f6036f7bf6debad4bf4
+  depends:
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - python_abi 3.12.* *_cp312
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - numpy >=1.25,<3
+  license: Apache-2.0
+  size: 35032
+  timestamp: 1791431667470
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-lint-0.17.5-np2py312hdd89193_25.conda
+  sha256: 732a9706bed10ce2a9ebf98c24ca5b0d74e250d4a81afe29010a8bf092365342
+  md5: fc128742bd5c7ca35747138d27e21f59
+  depends:
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - numpy >=1.25,<3
+  - python_abi 3.12.* *_cp312
+  license: Apache-2.0
+  size: 16390
+  timestamp: 1791427873644
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-package-0.16.5-np2py312hdd89193_25.conda
+  sha256: 75baf5d442e47e3b03ddf13cc108dd986f8637023be600b291dfb15ceea3a5aa
+  md5: 2fdfa5bcd4ca55022922f7a39c494fcb
+  depends:
+  - importlib-metadata
+  - importlib_resources
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - setuptools
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - python_abi 3.12.* *_cp312
+  license: Apache-2.0
+  size: 36004
+  timestamp: 1791427622370
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-pep257-0.17.5-np2py312hdd89193_25.conda
+  sha256: db39ca0fd2edd1cb99c2b389a8bdb55d280bb16960b256c3fb892e1b950829e0
+  md5: bd2ec07edb540586654824f39ce27d52
+  depends:
+  - pydocstyle
+  - python
+  - ros2-ament-lint
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - python_abi 3.12.* *_cp312
+  - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  license: Apache-2.0 OR MIT
+  size: 32585
+  timestamp: 1791430033534
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ament-uncrustify-0.17.5-np2py312hdd89193_25.conda
+  sha256: f6373c36573e7de81a19ab0e529659c8dc8251b5b64356c58dd1d9c0382c4507
+  md5: ea75193fda43bb87fb9608758a120c0f
+  depends:
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - ros2-uncrustify-vendor
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - python_abi 3.12.* *_cp312
+  license: Apache-2.0
+  size: 75052
+  timestamp: 1791435172575
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-builtin-interfaces-2.0.4-np2py312hdd89193_25.conda
+  sha256: 60d6c9f599c90e97e796b8453e23ab64e4422a0645a1a311267a5b3e64023eea
+  md5: 9844e80c1e4eefa93d002a118345a85e
+  depends:
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - ros2-rosidl-core-runtime
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - python_abi 3.12.* *_cp312
+  - numpy >=1.25,<3
+  license: Apache-2.0
+  size: 87537
+  timestamp: 1791448182023
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-cyclonedds-0.10.5-py312h420ed83_25.conda
+  sha256: 28f6a22744d260bb49390ee0b4d4f90b4d2fda7d70f3bbae23f46f9f38215a8f
+  md5: abb05dded85ba66cc42abb4e95e1cd7c
+  depends:
+  - cyclonedds >=0.10.5,<0.11.0a0
+  - openssl
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-iceoryx-binding-c
+  - ros2-iceoryx-hoofs
+  - ros2-iceoryx-posh
+  - ros2-ros-workspace
+  - python_abi 3.12.* *_cp312
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - openssl >=3.5.9,<4.0a0
+  license: EPL-2.0 OR BSD-3-Clause
+  size: 8168
+  timestamp: 1791430903265
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-distro-mutex-0.19.0-jazzy_26.conda
+  sha256: 735e692df749483b8ea186072536e30833585d0517a8028b0701cab6046b15ee
+  md5: ed597e412998dba8c1d5e4972effe509
+  license: BSD-3-Clause
+  size: 2247
+  timestamp: 1792621453741
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-domain-coordinator-0.12.2-np2py312hdd89193_25.conda
+  sha256: a66b734029f31d194f13672d8229f79b6a84adb87297e66833bdf5cdadc1d064
+  md5: a38292d927eb86fc6d8603d3b3ec2f2a
+  depends:
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - python_abi 3.12.* *_cp312
+  - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  license: Apache-2.0
+  size: 18684
+  timestamp: 1791431708795
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-fastcdr-2.2.8-np2py312hdd89193_25.conda
+  sha256: f08a50a87e40cb36ca0661b7e0f6ef205ae35b101e0c48838540f96b619ad748
+  md5: 35ec1fac97c68ef49b0dc303460f50f8
+  depends:
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - numpy >=1.25,<3
+  - python_abi 3.12.* *_cp312
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  license: Apache-2.0
+  size: 96529
+  timestamp: 1791432566523
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-fastrtps-2.14.7-np2py312h679732a_25.conda
+  sha256: d2bed29caae120b4ecca92eb39cbe0503814e04a2b28e3cd53e0f2b2a8bba09a
+  md5: 710fbf3ae2c60f4ec8057f6daa50d460
+  depends:
+  - openssl
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-fastcdr
+  - ros2-foonathan-memory-vendor
+  - ros2-ros-workspace
+  - tinyxml2
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - numpy >=1.25,<3
+  - python_abi 3.12.* *_cp312
+  - tinyxml2 >=11.0.0,<11.1.0a0
+  - openssl >=3.5.9,<4.0a0
+  license: Apache-2.0
+  size: 3152455
+  timestamp: 1791438357226
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-fastrtps-cmake-module-3.6.4-np2py312hdd89193_25.conda
+  sha256: 49259f9a42a667ea0a606dc9d5407c546e73851f303b4b9ed3fd5387f743b0d2
+  md5: 5a1266a5b7b9fba1d777d44daa277133
+  depends:
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - python_abi 3.12.* *_cp312
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - numpy >=1.25,<3
+  license: Apache-2.0
+  size: 24839
+  timestamp: 1791438318999
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-foonathan-memory-vendor-1.3.1-np2py312hdd89193_25.conda
+  sha256: d2967b3cc6c0743316b89937a831844d5930b378c321a7453f1bcfb026f42451
+  md5: 772f4dd3893faf4d01a70dd54bae7384
+  depends:
+  - foonathan-memory
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - cmake
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - numpy >=1.25,<3
+  - python_abi 3.12.* *_cp312
+  - foonathan-memory >=0.7.4,<0.7.5.0a0
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  license: Apache-2.0 OR Zlib
+  size: 17564
+  timestamp: 1791437150995
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-gmock-vendor-1.14.9000-np2py312hdd89193_25.conda
+  sha256: 0a2846a7eca5fc30288d4a32263074a470072f47d5fe470f8897a81d0257e7c6
+  md5: 569e30c5ce50fa4e0029e84af93c75da
+  depends:
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-gtest-vendor
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - python_abi 3.12.* *_cp312
+  - numpy >=1.25,<3
+  license: BSD-3-Clause
+  size: 121347
+  timestamp: 1791429066118
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-gtest-vendor-1.14.9000-np2py312hdd89193_25.conda
+  sha256: 0ceac0542804f1edbdfbf8d858452889b28bc14f25c20d76a258d3c17d3e5003
+  md5: 6fcc8e08e56571303f90158fd9220380
+  depends:
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - python_abi 3.12.* *_cp312
+  license: BSD-3-Clause
+  size: 208072
+  timestamp: 1791427957829
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-iceoryx-binding-c-2.95.8-py312h7accfcc_25.conda
+  sha256: 118c5e51b64decdba68f6f6e4e17674254e96adfd5b214458cab7d9109962575
+  md5: cd07ece63c068b17946d85ec3f5bcafc
+  depends:
+  - libiceoryx-binding-c >=2.95.8,<2.96.0a0
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - python_abi 3.12.* *_cp312
+  license: Apache-2.0
+  size: 7814
+  timestamp: 1791430320015
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-iceoryx-hoofs-2.95.8-py312h7accfcc_25.conda
+  sha256: c991d382fb83f9f8b126e6f0bba82790b26d04d90d713f8edafb2bee4eda8cf6
+  md5: b944e7d4d08b55e41e9bcede925aacb7
+  depends:
+  - libiceoryx-hoofs >=2.95.8,<2.96.0a0
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - python_abi 3.12.* *_cp312
+  license: Apache-2.0
+  size: 7221
+  timestamp: 1791428260795
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-iceoryx-posh-2.95.8-py312h7accfcc_25.conda
+  sha256: 1d13daf96542f12a48dc6512e130487c040fdf320cf58471d292bca9803a2e76
+  md5: 9c8db45bff8de90b120cd2834330e9d8
+  depends:
+  - libiceoryx-posh >=2.95.8,<2.96.0a0
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-iceoryx-hoofs
+  - ros2-ros-workspace
+  - python_abi 3.12.* *_cp312
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  license: Apache-2.0
+  size: 7783
+  timestamp: 1791429115897
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-libyaml-vendor-1.6.4-np2py312hdd89193_25.conda
+  sha256: 906c753ed85fba0d7a213cd0d94bef9d7cc96dacf718be2e0c596957c83b5854
+  md5: abfd7116ddc12c5b65ca9617dc5cb447
+  depends:
+  - pkg-config
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - yaml
+  - yaml-cpp
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - yaml-cpp >=0.8.0,<0.9.0a0
+  - numpy >=1.25,<3
+  - yaml >=0.2.5,<0.3.0a0
+  - python_abi 3.12.* *_cp312
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  license: Apache-2.0 OR MIT
+  size: 27130
+  timestamp: 1791440048602
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-lifecycle-msgs-2.0.4-np2py312hdd89193_25.conda
+  sha256: 6d0a586a59498e0a5d1f2334ca1dd2673508053189046be2ba09e2c0bc59ed11
+  md5: 648cabc465b033d7e895c09a753dc6fe
+  depends:
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - ros2-rosidl-default-runtime
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - python_abi 3.12.* *_cp312
+  license: Apache-2.0
+  size: 255985
+  timestamp: 1791449363653
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-python-cmake-module-0.11.1-np2py312hdd89193_25.conda
+  sha256: 7d0d22caeab384afb7bb147cbe14845afd2c232a23f448ac1fcef426c9c93d52
+  md5: 8055f0da9dee64980b626d2f83ecb143
+  depends:
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - numpy >=1.25,<3
+  - python_abi 3.12.* *_cp312
+  license: Apache-2.0
+  size: 25204
+  timestamp: 1791438065097
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rcl-9.2.11-np2py312hdd89193_25.conda
+  sha256: 96393f68d0765b744b987fbb632048824d9eee3faea4b3f8ac5fe34de478ab6d
+  md5: ac5903dabfe7126a6e5d1c53d7b60026
+  depends:
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-libyaml-vendor
+  - ros2-rcl-interfaces
+  - ros2-rcl-logging-interface
+  - ros2-rcl-logging-spdlog
+  - ros2-rcl-yaml-param-parser
+  - ros2-rcutils
+  - ros2-rmw
+  - ros2-rmw-implementation
+  - ros2-ros-workspace
+  - ros2-rosidl-runtime-c
+  - ros2-service-msgs
+  - ros2-tracetools
+  - ros2-type-description-interfaces
+  - yaml
+  - yaml-cpp
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - numpy >=1.25,<3
+  - yaml-cpp >=0.8.0,<0.9.0a0
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - yaml >=0.2.5,<0.3.0a0
+  - python_abi 3.12.* *_cp312
+  license: Apache-2.0
+  size: 198146
+  timestamp: 1791452391489
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rcl-action-9.2.11-np2py312hdd89193_25.conda
+  sha256: c33251e42831ad587f00d5b77bdb1cbf51003bf6401a6c5206f49b382b42eed1
+  md5: 9fc6d6c0d22f7e4a7711ed9dbfee284c
+  depends:
+  - python
+  - ros2-action-msgs
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-rcl
+  - ros2-rcutils
+  - ros2-rmw
+  - ros2-ros-workspace
+  - ros2-rosidl-runtime-c
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - python_abi 3.12.* *_cp312
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - numpy >=1.25,<3
+  license: Apache-2.0
+  size: 83917
+  timestamp: 1791452507071
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rcl-interfaces-2.0.4-np2py312hdd89193_25.conda
+  sha256: 32c37379c628354b30b933fb4c9d00506a4863d984e6dd36d81825ce54c91fe4
+  md5: 48a1ecbe4951c9c99653ce0ce8affb5e
+  depends:
+  - python
+  - ros2-builtin-interfaces
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - ros2-rosidl-default-runtime
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - python_abi 3.12.* *_cp312
+  - numpy >=1.25,<3
+  license: Apache-2.0
+  size: 489270
+  timestamp: 1791449236400
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rcl-lifecycle-9.2.11-np2py312hdd89193_25.conda
+  sha256: b427cbf95349ec154020fd916251841ca08105f9fd0f2750298ac29218582b30
+  md5: d7b96b8cbfb1a86050a619106d176017
+  depends:
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-lifecycle-msgs
+  - ros2-rcl
+  - ros2-rcutils
+  - ros2-rmw
+  - ros2-ros-workspace
+  - ros2-rosidl-runtime-c
+  - ros2-tracetools
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - python_abi 3.12.* *_cp312
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - numpy >=1.25,<3
+  license: Apache-2.0
+  size: 57945
+  timestamp: 1791452457160
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rcl-logging-interface-3.1.1-np2py312hdd89193_25.conda
+  sha256: 99149dd1645644001c97504e8d3244ab45fecbb7c81ba6eb1aec1027844bb68c
+  md5: 0a19fdd689c8d271be46393390f0dcee
+  depends:
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-rcutils
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - python_abi 3.12.* *_cp312
+  - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  license: Apache-2.0
+  size: 36047
+  timestamp: 1791443172117
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rcl-logging-spdlog-3.1.1-np2py312hcd4b164_25.conda
+  sha256: dbde81970b8f19068b8c35c30d0c679fa748518db72149c9c2ca43b02682ecb3
+  md5: 0f2b95279671fd5da1b77f6e3b000a88
+  depends:
+  - fmt
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-rcl-logging-interface
+  - ros2-rcpputils
+  - ros2-rcutils
+  - ros2-ros-workspace
+  - ros2-spdlog-vendor
+  - spdlog
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - numpy >=1.25,<3
+  - python_abi 3.12.* *_cp312
+  - spdlog >=1.17.0,<1.18.0a0
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - fmt >=12.1.0,<12.2.0a0
+  license: Apache-2.0
+  size: 48059
+  timestamp: 1791444670352
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rcl-yaml-param-parser-9.2.11-np2py312hdd89193_25.conda
+  sha256: 83663c045f55b816550b0aa856d716cc9b68037a650292cbc545fe6e481e26c5
+  md5: 1e8607ee360f448b6d45a4ceca2e8b33
+  depends:
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-libyaml-vendor
+  - ros2-rcutils
+  - ros2-rmw
+  - ros2-ros-workspace
+  - yaml
+  - yaml-cpp
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - yaml >=0.2.5,<0.3.0a0
+  - yaml-cpp >=0.8.0,<0.9.0a0
+  - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - python_abi 3.12.* *_cp312
+  license: Apache-2.0
+  size: 53250
+  timestamp: 1791446344310
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rclpy-7.1.12-np2py312hdd89193_25.conda
+  sha256: a5f50b78a3c2b7d66e668a85e53470b69b008d75e467cbae84d826bb9519f2e1
+  md5: 4ca9f02ecb234e166503b18a4af29426
+  depends:
+  - python
+  - pyyaml
+  - ros2-action-msgs
+  - ros2-ament-index-python
+  - ros2-builtin-interfaces
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-lifecycle-msgs
+  - ros2-rcl
+  - ros2-rcl-action
+  - ros2-rcl-interfaces
+  - ros2-rcl-lifecycle
+  - ros2-rcl-logging-interface
+  - ros2-rcl-yaml-param-parser
+  - ros2-rmw
+  - ros2-rmw-implementation
+  - ros2-ros-workspace
+  - ros2-rosgraph-msgs
+  - ros2-rosidl-runtime-c
+  - ros2-rpyutils
+  - ros2-unique-identifier-msgs
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - python_abi 3.12.* *_cp312
+  - numpy >=1.25,<3
+  license: Apache-2.0
+  size: 588911
+  timestamp: 1791452560550
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rcpputils-2.11.4-np2py312hdd89193_25.conda
+  sha256: 4b4b0d6fcb568683e3519aa60fe402013d04a1d899f01f7cfffd30158acd8a2c
+  md5: ee42c0c3824480d9c7156252156681c9
+  depends:
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-rcutils
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - numpy >=1.25,<3
+  - python_abi 3.12.* *_cp312
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  license: Apache-2.0 OR BSD-3-Clause
+  size: 86193
+  timestamp: 1791441849354
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rcutils-6.7.6-np2py312hdd89193_25.conda
+  sha256: d71cdd650c6bf3a2549504af8428f19bcfc9c88586648513165953648fc81341
+  md5: a9d8b542b0a1ab10426931a3bf948f72
+  depends:
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - python_abi 3.12.* *_cp312
+  license: Apache-2.0
+  size: 127468
+  timestamp: 1791440954115
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rmw-7.3.4-np2py312hdd89193_25.conda
+  sha256: a5f8e20616574cd4f935514db0cb0bb684eddd674545b850c62a35ba9cb60603
+  md5: 82f4ac2ac7dc4773aaff0af1c675a6a4
+  depends:
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-rcutils
+  - ros2-ros-workspace
+  - ros2-rosidl-dynamic-typesupport
+  - ros2-rosidl-runtime-c
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - python_abi 3.12.* *_cp312
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - numpy >=1.25,<3
+  license: Apache-2.0
+  size: 99056
+  timestamp: 1791444492609
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rmw-connextdds-0.22.3-np2py312hdd89193_25.conda
+  sha256: 97243d03b055df3e2f2002a6b7a84c8a36c91cf0fb1b898739b4917a22d28323
+  md5: 31283001f7374a4563f0cec8e9429af9
+  depends:
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-rmw-connextdds-common
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - numpy >=1.25,<3
+  - python_abi 3.12.* *_cp312
+  license: Apache-2.0
+  size: 29287
+  timestamp: 1791452288835
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rmw-connextdds-common-0.22.3-np2py312hdd89193_25.conda
+  sha256: ef3ccad2fb8df1c14cb186116ff1bf1d1db1ccaeff9cefe4fca8705d4c402ea2
+  md5: fd5e49ca9eeba6aa8fb0b44719ff80ce
+  depends:
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-fastcdr
+  - ros2-rcpputils
+  - ros2-rcutils
+  - ros2-rmw
+  - ros2-rmw-dds-common
+  - ros2-ros-workspace
+  - ros2-rosidl-runtime-c
+  - ros2-rosidl-runtime-cpp
+  - ros2-rosidl-typesupport-fastrtps-c
+  - ros2-rosidl-typesupport-fastrtps-cpp
+  - ros2-rosidl-typesupport-introspection-c
+  - ros2-rosidl-typesupport-introspection-cpp
+  - ros2-rti-connext-dds-cmake-module
+  - ros2-tracetools
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - python_abi 3.12.* *_cp312
+  - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  license: Apache-2.0
+  size: 51163
+  timestamp: 1791451635864
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rmw-cyclonedds-cpp-2.2.4-np2py312hdd89193_25.conda
+  sha256: ae3eb66a207d6d53d4a31bcd40f0a136a12e7712a56018d768eba7e9dc1d2954
+  md5: 2e02fe9f383dc2c89ce1fed697ec8558
+  depends:
+  - python
+  - ros2-cyclonedds
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-iceoryx-binding-c
+  - ros2-rcpputils
+  - ros2-rcutils
+  - ros2-rmw
+  - ros2-rmw-dds-common
+  - ros2-ros-workspace
+  - ros2-rosidl-runtime-c
+  - ros2-rosidl-typesupport-introspection-c
+  - ros2-rosidl-typesupport-introspection-cpp
+  - ros2-tracetools
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - python_abi 3.12.* *_cp312
+  - numpy >=1.25,<3
+  license: Apache-2.0
+  size: 184113
+  timestamp: 1791451708209
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rmw-dds-common-3.1.1-np2py312hdd89193_25.conda
+  sha256: a9b170a56332c674952ae47220e4df1286d89d1c524d4ed7e198bf4d01b2eb02
+  md5: 5de122577414abdf6177ecddc2e073f3
+  depends:
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-rcpputils
+  - ros2-rcutils
+  - ros2-rmw
+  - ros2-ros-workspace
+  - ros2-rosidl-default-runtime
+  - ros2-rosidl-runtime-c
+  - ros2-rosidl-runtime-cpp
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - numpy >=1.25,<3
+  - python_abi 3.12.* *_cp312
+  license: Apache-2.0
+  size: 188295
+  timestamp: 1791448902452
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rmw-fastrtps-cpp-8.4.4-np2py312hdd89193_25.conda
+  sha256: 48f09e68bb8baf8e3ab66f683cb7c37051cb2e40cdf62d2cbb1243a555bf0098
+  md5: 192987b691868ddab7be802313e402ca
+  depends:
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-fastcdr
+  - ros2-fastrtps
+  - ros2-fastrtps-cmake-module
+  - ros2-rcpputils
+  - ros2-rcutils
+  - ros2-rmw
+  - ros2-rmw-dds-common
+  - ros2-rmw-fastrtps-shared-cpp
+  - ros2-ros-workspace
+  - ros2-rosidl-dynamic-typesupport
+  - ros2-rosidl-dynamic-typesupport-fastrtps
+  - ros2-rosidl-runtime-c
+  - ros2-rosidl-runtime-cpp
+  - ros2-rosidl-typesupport-fastrtps-c
+  - ros2-rosidl-typesupport-fastrtps-cpp
+  - ros2-tracetools
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - python_abi 3.12.* *_cp312
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - numpy >=1.25,<3
+  license: Apache-2.0
+  size: 148671
+  timestamp: 1791452199830
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rmw-fastrtps-dynamic-cpp-8.4.4-np2py312hdd89193_25.conda
+  sha256: fa72b307f1615b28d5e138cc4999ba1650bd41336b4da8a4ceeea3f04957e008
+  md5: 62cd75e198b9bff01f4dd84a2e7da59a
+  depends:
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-fastcdr
+  - ros2-fastrtps
+  - ros2-fastrtps-cmake-module
+  - ros2-rcpputils
+  - ros2-rcutils
+  - ros2-rmw
+  - ros2-rmw-dds-common
+  - ros2-rmw-fastrtps-shared-cpp
+  - ros2-ros-workspace
+  - ros2-rosidl-runtime-c
+  - ros2-rosidl-typesupport-introspection-c
+  - ros2-rosidl-typesupport-introspection-cpp
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - python_abi 3.12.* *_cp312
+  - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  license: Apache-2.0
+  size: 173657
+  timestamp: 1791452047307
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rmw-fastrtps-shared-cpp-8.4.4-np2py312hdd89193_25.conda
+  sha256: adab142b429987fd0d99f8fbd52107b56cf29137f92a033006df4c003ddc020d
+  md5: 7f1fa6d7e2175cb7fcb5009c43014bfe
+  depends:
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-fastcdr
+  - ros2-fastrtps
+  - ros2-fastrtps-cmake-module
+  - ros2-rcpputils
+  - ros2-rcutils
+  - ros2-rmw
+  - ros2-rmw-dds-common
+  - ros2-ros-workspace
+  - ros2-rosidl-dynamic-typesupport
+  - ros2-rosidl-typesupport-introspection-c
+  - ros2-rosidl-typesupport-introspection-cpp
+  - ros2-tracetools
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - python_abi 3.12.* *_cp312
+  - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  license: Apache-2.0
+  size: 238769
+  timestamp: 1791451459908
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rmw-implementation-2.15.6-np2py312hdd89193_25.conda
+  sha256: 822f97461ed65c556e06207cc4f92c5565c4f865e741fe8e2e695d93ab8d5538
+  md5: 29d5d788480a51ae1c3553f2e3d6a906
+  depends:
+  - python
+  - ros2-ament-index-cpp
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-rcpputils
+  - ros2-rcutils
+  - ros2-rmw-connextdds
+  - ros2-rmw-cyclonedds-cpp
+  - ros2-rmw-fastrtps-cpp
+  - ros2-rmw-fastrtps-dynamic-cpp
+  - ros2-rmw-implementation-cmake
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - python_abi 3.12.* *_cp312
+  license: Apache-2.0
+  size: 58505
+  timestamp: 1791452336001
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rmw-implementation-cmake-7.3.4-np2py312hdd89193_26.conda
+  sha256: 17ada03ec508e74af1edbe740579c1b08cc0746380247b75a857f2898efb1c65
+  md5: e661a08b65680c0c4736d3cab86887d9
+  depends:
+  - python
+  - ros2-ament-cmake
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - python_abi 3.12.* *_cp312
+  - numpy >=1.25,<3
+  license: Apache-2.0
+  size: 27483
+  timestamp: 1792649785102
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ros-environment-4.2.1-np2py312hdd89193_25.conda
+  sha256: fdc90756e15b4fbb3aad64f204416c5f25b2e52473a91b327b95b020081b8ddc
+  md5: 95107dcf935a3cd526d0b43efb3a2ebb
+  depends:
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - numpy >=1.25,<3
+  - python_abi 3.12.* *_cp312
+  license: Apache-2.0
+  size: 18596
+  timestamp: 1791427774836
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ros-workspace-1.0.3-np2py312hdd89193_25.conda
+  sha256: 12b58d7b6c80989451faee3a423b33bade07690040d9b81490fd4e4e4fbaee2d
+  md5: b38e69ee186d79de4250d7a35008ddd9
+  depends:
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - python_abi 3.12.* *_cp312
+  - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  license: Apache-2.0
+  size: 32669
+  timestamp: 1791427727589
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ros2cli-0.32.13-np2py312hdd89193_26.conda
+  sha256: 68d08d7f47d435eaba776886c45d2b6fe0af0669f0ad4b04f8305f96d00c1fed
+  md5: f9fd24b12b4ec55e687edd05869aa63a
+  depends:
+  - argcomplete
+  - importlib-metadata
+  - packaging
+  - psutil
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-rclpy
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - numpy >=1.25,<3
+  - python_abi 3.12.* *_cp312
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  license: Apache-2.0
+  size: 85893
+  timestamp: 1792621490444
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ros2node-0.32.13-np2py312hdd89193_25.conda
+  sha256: 50535f8b95c345cdb6d363310f731c31caa51520326288414631c7ae1a66edf3
+  md5: e192d6f9efb1f4cdda232ce05f88a591
+  depends:
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-rclpy
+  - ros2-ros-workspace
+  - ros2-ros2cli
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - python_abi 3.12.* *_cp312
+  license: Apache-2.0
+  size: 40162
+  timestamp: 1791456231540
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ros2pkg-0.32.13-np2py312hdd89193_25.conda
+  sha256: b565c621ba3e3cc795455a5da43c97f6d564966035daa335e043b95691ae24ed
+  md5: bc531f86e5351315935a2c41732ca45c
+  depends:
+  - catkin_pkg
+  - empy
+  - importlib_resources
+  - python
+  - ros2-ament-copyright
+  - ros2-ament-index-python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - ros2-ros2cli
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - numpy >=1.25,<3
+  - python_abi 3.12.* *_cp312
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  license: Apache-2.0
+  size: 55534
+  timestamp: 1791456399735
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ros2run-0.32.13-np2py312hdd89193_25.conda
+  sha256: 8fd4dc53fc7e9ca111a42f2fa304c7e04d0d82355527a19618239f5a9e628500
+  md5: 3971ea1c862213ce7e449fe95bd670d3
+  depends:
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - ros2-ros2cli
+  - ros2-ros2pkg
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - python_abi 3.12.* *_cp312
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - numpy >=1.25,<3
+  license: Apache-2.0
+  size: 22145
+  timestamp: 1791458502621
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-ros2topic-0.32.13-np2py312hdd89193_25.conda
+  sha256: 2b4cf4b824f5cce1392fc09cd5cbb301dbe202394043cd14708b50b27ef0bf83
+  md5: a4ba2d30689f334216b09cbcb78f64fd
+  depends:
+  - numpy
+  - python
+  - pyyaml
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-rclpy
+  - ros2-ros-workspace
+  - ros2-ros2cli
+  - ros2-rosidl-runtime-py
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - python_abi 3.12.* *_cp312
+  - numpy >=1.25,<3
+  license: Apache-2.0 OR BSD-3-Clause
+  size: 71122
+  timestamp: 1791456045130
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosgraph-msgs-2.0.4-np2py312hdd89193_25.conda
+  sha256: 18bb41ed0dd2c746ec127dc03442e24fd7158c31059d466c224638cea4752036
+  md5: ace1b85158b16c94359959748ec16a5c
+  depends:
+  - python
+  - ros2-builtin-interfaces
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-rcl-interfaces
+  - ros2-ros-workspace
+  - ros2-rosidl-default-runtime
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - numpy >=1.25,<3
+  - python_abi 3.12.* *_cp312
+  license: Apache-2.0
+  size: 221218
+  timestamp: 1791451778686
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-adapter-4.6.9-np2py312hdd89193_25.conda
+  sha256: 6ddcd750c7b0792686aef218555954c11a22f1ce7150a8f12301fa27ff67dab0
+  md5: 5cf09f32d4f67e768310407c1d7d807e
+  depends:
+  - empy
+  - python
+  - ros2-ament-cmake-core
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - ros2-rosidl-cli
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - python_abi 3.12.* *_cp312
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - numpy >=1.25,<3
+  license: Apache-2.0
+  size: 60918
+  timestamp: 1791438140875
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-cli-4.6.9-np2py312hdd89193_26.conda
+  sha256: f384e4f8d542e3e534e788de3616e8bd2e59529eecf63dbcfa229e8e10aec1eb
+  md5: 60eadacbfc250f9d5ec576565ad64e73
+  depends:
+  - argcomplete
+  - importlib-metadata
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - python_abi 3.12.* *_cp312
+  - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  license: Apache-2.0
+  size: 48646
+  timestamp: 1792647638865
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-cmake-4.6.9-np2py312hdd89193_25.conda
+  sha256: e9fd78d01a331160dcdc9484fc6ce8433b2b827ea6399a5b5a3d6dcc5c187ca3
+  md5: 31090c3f71dd4965ae763999f6c9db47
+  depends:
+  - empy
+  - python
+  - ros2-ament-cmake
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - ros2-rosidl-pycommon
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - python_abi 3.12.* *_cp312
+  - numpy >=1.25,<3
+  license: Apache-2.0
+  size: 33931
+  timestamp: 1791441807994
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-core-runtime-0.2.1-np2py312hdd89193_25.conda
+  sha256: 52f2fde4e9d8845fe9524c5fa0ca938e423aeeb5d0dd7e1dc99211da359aae9a
+  md5: 0ae5269f012faf6784988fec4c568c36
+  depends:
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - ros2-rosidl-generator-py
+  - ros2-rosidl-generator-rs
+  - ros2-rosidl-runtime-c
+  - ros2-rosidl-runtime-cpp
+  - ros2-rosidl-typesupport-c
+  - ros2-rosidl-typesupport-cpp
+  - ros2-rosidl-typesupport-fastrtps-c
+  - ros2-rosidl-typesupport-fastrtps-cpp
+  - ros2-rosidl-typesupport-introspection-c
+  - ros2-rosidl-typesupport-introspection-cpp
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - numpy >=1.25,<3
+  - python_abi 3.12.* *_cp312
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  license: Apache-2.0
+  size: 28929
+  timestamp: 1791448103868
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-default-runtime-1.6.1-np2py312hdd89193_25.conda
+  sha256: b8318cfb52c8c7c9b177b1499690c9415832af003a1e81367ff50f17b19a722d
+  md5: 2d2c3166748d8992c4af402bc59a710b
+  depends:
+  - python
+  - ros2-action-msgs
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - ros2-rosidl-core-runtime
+  - ros2-service-msgs
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - numpy >=1.25,<3
+  - python_abi 3.12.* *_cp312
+  license: Apache-2.0
+  size: 29488
+  timestamp: 1791448680771
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-dynamic-typesupport-0.1.2-np2py312hdd89193_25.conda
+  sha256: 86679c9d0c4d7c9a4daebda93c0009d39c5809da5c6fb11b828701265444ed0e
+  md5: ddfcc55cef9396ce8e96ddc060a3a273
+  depends:
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-rcutils
+  - ros2-ros-workspace
+  - ros2-rosidl-runtime-c
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - numpy >=1.25,<3
+  - python_abi 3.12.* *_cp312
+  license: Apache-2.0
+  size: 67906
+  timestamp: 1791443113334
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-dynamic-typesupport-fastrtps-0.1.0-np2py312hdd89193_25.conda
+  sha256: e05787e0488cfb2ff4cc8d1deb05f2e179886855dec36aaaab772e5b31e2f5f2
+  md5: c11b7d7261f02894aeabf457a60ea678
+  depends:
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-fastcdr
+  - ros2-fastrtps
+  - ros2-rcutils
+  - ros2-ros-workspace
+  - ros2-rosidl-dynamic-typesupport
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - python_abi 3.12.* *_cp312
+  license: Apache-2.0
+  size: 83301
+  timestamp: 1791444608771
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-generator-c-4.6.9-np2py312hdd89193_25.conda
+  sha256: e5010314491d717e3a3bc62b034b876fb1af1b6bc33ce2493e6fc12909801242
+  md5: 88053989781037704adc89462bc09112
+  depends:
+  - python
+  - ros2-ament-cmake-core
+  - ros2-ament-index-python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-rcutils
+  - ros2-ros-workspace
+  - ros2-rosidl-cli
+  - ros2-rosidl-cmake
+  - ros2-rosidl-generator-type-description
+  - ros2-rosidl-parser
+  - ros2-rosidl-pycommon
+  - ros2-rosidl-typesupport-interface
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - python_abi 3.12.* *_cp312
+  - numpy >=1.25,<3
+  license: Apache-2.0
+  size: 50598
+  timestamp: 1791443051273
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-generator-cpp-4.6.9-np2py312hdd89193_25.conda
+  sha256: 8d73a7b6cb74a6554f22862b42f4d96f8979b9e6a2c095176acbdd80b401e1b1
+  md5: 7d134addd6e37c17ec65ad110ce9ee02
+  depends:
+  - python
+  - ros2-ament-cmake-core
+  - ros2-ament-index-python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - ros2-rosidl-cli
+  - ros2-rosidl-cmake
+  - ros2-rosidl-generator-c
+  - ros2-rosidl-generator-type-description
+  - ros2-rosidl-parser
+  - ros2-rosidl-pycommon
+  - ros2-rosidl-runtime-cpp
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - python_abi 3.12.* *_cp312
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - numpy >=1.25,<3
+  license: Apache-2.0
+  size: 47330
+  timestamp: 1791444358947
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-generator-py-0.22.2-np2py312hdd89193_25.conda
+  sha256: c10a37992fd6396405818183583923a35c6a54e902ac2a426b42f80f84f636e6
+  md5: ae559180b4a2016b665155a5d636eff3
+  depends:
+  - numpy
+  - python
+  - ros2-ament-cmake
+  - ros2-ament-cmake-cppcheck
+  - ros2-ament-cmake-cpplint
+  - ros2-ament-cmake-flake8
+  - ros2-ament-cmake-pep257
+  - ros2-ament-cmake-uncrustify
+  - ros2-ament-index-python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-python-cmake-module
+  - ros2-rmw
+  - ros2-ros-workspace
+  - ros2-rosidl-cli
+  - ros2-rosidl-generator-c
+  - ros2-rosidl-parser
+  - ros2-rosidl-pycommon
+  - ros2-rosidl-runtime-c
+  - ros2-rosidl-typesupport-c
+  - ros2-rosidl-typesupport-interface
+  - ros2-rpyutils
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - python_abi 3.12.* *_cp312
+  - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  license: Apache-2.0
+  size: 58845
+  timestamp: 1791448060455
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-generator-rs-0.5.0-np2py312hdd89193_25.conda
+  sha256: be1a76e9e596cd310126905a2c2d11ed2fbabac2bb72328d9529c3550afcd25b
+  md5: 12ef38b413339e447ff25b5424eec8a2
+  depends:
+  - python
+  - ros2-ament-cmake
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-environment
+  - ros2-ros-workspace
+  - ros2-rosidl-generator-c
+  - ros2-rosidl-parser
+  - ros2-rosidl-pycommon
+  - ros2-rosidl-typesupport-c
+  - ros2-rosidl-typesupport-interface
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - python_abi 3.12.* *_cp312
+  - numpy >=1.25,<3
+  license: Apache-2.0
+  size: 48413
+  timestamp: 1791448016033
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-generator-type-description-4.6.9-np2py312hdd89193_25.conda
+  sha256: 266c4eeb4d80e78cde8a97c59d360f457afbd6f4f0125749868c29a44aed3223
+  md5: a6e2c7f890ae3dd465bee859a5b7a3cb
+  depends:
+  - python
+  - ros2-ament-cmake-core
+  - ros2-ament-index-python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - ros2-rosidl-cli
+  - ros2-rosidl-parser
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - python_abi 3.12.* *_cp312
+  - numpy >=1.25,<3
+  license: Apache-2.0
+  size: 46112
+  timestamp: 1791441116493
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-parser-4.6.9-np2py312hdd89193_25.conda
+  sha256: 7cfd51a9b22607e952feb7084cf02d02fa910bc00e6daa9fe4b0edc4b1cd984b
+  md5: 791fc9158b31eb910140382b0c93ceca
+  depends:
+  - lark-parser
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - ros2-rosidl-adapter
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - python_abi 3.12.* *_cp312
+  license: Apache-2.0
+  size: 57913
+  timestamp: 1791439950519
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-pycommon-4.6.9-np2py312hdd89193_25.conda
+  sha256: 7bb16587905d9c882f48882a034e6f75be409e5eddd4ba074b8b3fe8e6e24059
+  md5: a5ae8209f8294e04021518857c85f4da
+  depends:
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - ros2-rosidl-parser
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - python_abi 3.12.* *_cp312
+  - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  license: Apache-2.0
+  size: 23568
+  timestamp: 1791441073791
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-runtime-c-4.6.9-np2py312hdd89193_25.conda
+  sha256: 75d1dbbed2277e9b75e856dc5dd7849f68d4e4ac8c37efa3255a64b065916005
+  md5: 1440804fbecc658f41040dbe5c67d802
+  depends:
+  - python
+  - ros2-ament-cmake
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-rcutils
+  - ros2-ros-workspace
+  - ros2-rosidl-typesupport-interface
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - python_abi 3.12.* *_cp312
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - numpy >=1.25,<3
+  license: Apache-2.0
+  size: 87380
+  timestamp: 1791441709039
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-runtime-cpp-4.6.9-np2py312hdd89193_25.conda
+  sha256: 4e918b136f4b95cb075c63b6cd0b87e846ee25768bae1ec7a389d7579fff4e6c
+  md5: e526fd39c292b269213b26ce153c56f9
+  depends:
+  - python
+  - ros2-ament-cmake
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - ros2-rosidl-runtime-c
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - python_abi 3.12.* *_cp312
+  - numpy >=1.25,<3
+  license: Apache-2.0
+  size: 38292
+  timestamp: 1791442903763
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-runtime-py-0.13.2-np2py312hdd89193_25.conda
+  sha256: 69025f33298397eaa25ee246e3e7adf4494fb48318d47db7d88bdfc9c3cc805f
+  md5: 15de3d07f6bd062f0c2d0f693e85f220
+  depends:
+  - numpy
+  - python
+  - pyyaml
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - ros2-rosidl-parser
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - python_abi 3.12.* *_cp312
+  - numpy >=1.25,<3
+  license: Apache-2.0
+  size: 41284
+  timestamp: 1791453778366
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-typesupport-c-3.2.3-np2py312hdd89193_25.conda
+  sha256: 4804d1ad4650583ae1cb6a323e5ac25427dfc91ced4eb7b4fbe2c8b41060ad74
+  md5: 3bfbe341b7f75399939f18c9c094cd8c
+  depends:
+  - python
+  - ros2-ament-cmake-core
+  - ros2-ament-index-python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-rcpputils
+  - ros2-rcutils
+  - ros2-ros-workspace
+  - ros2-rosidl-cli
+  - ros2-rosidl-generator-c
+  - ros2-rosidl-pycommon
+  - ros2-rosidl-runtime-c
+  - ros2-rosidl-typesupport-fastrtps-c
+  - ros2-rosidl-typesupport-interface
+  - ros2-rosidl-typesupport-introspection-c
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - numpy >=1.25,<3
+  - python_abi 3.12.* *_cp312
+  license: Apache-2.0
+  size: 51540
+  timestamp: 1791447662181
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-typesupport-cpp-3.2.3-np2py312hdd89193_25.conda
+  sha256: 051254360a42e72d37836bdb6c1d2839f55bde321ad1f6c9f35d8ee733cb79df
+  md5: b3e49343aeaa80968cdc0920484d0f9a
+  depends:
+  - python
+  - ros2-ament-cmake-core
+  - ros2-ament-index-python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-rcpputils
+  - ros2-rcutils
+  - ros2-ros-workspace
+  - ros2-rosidl-cli
+  - ros2-rosidl-generator-c
+  - ros2-rosidl-generator-type-description
+  - ros2-rosidl-pycommon
+  - ros2-rosidl-runtime-c
+  - ros2-rosidl-runtime-cpp
+  - ros2-rosidl-typesupport-c
+  - ros2-rosidl-typesupport-fastrtps-cpp
+  - ros2-rosidl-typesupport-interface
+  - ros2-rosidl-typesupport-introspection-cpp
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - numpy >=1.25,<3
+  - python_abi 3.12.* *_cp312
+  license: Apache-2.0
+  size: 50850
+  timestamp: 1791447911317
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-typesupport-fastrtps-c-3.6.4-np2py312hdd89193_25.conda
+  sha256: 140f591f399fada876fd4fb8eb8e23b0f1f914e40ba8c66f4b3236f30460e868
+  md5: 3182209becdb925e2dc7215ee793e0c9
+  depends:
+  - python
+  - ros2-ament-cmake-ros
+  - ros2-ament-index-python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-fastcdr
+  - ros2-fastrtps-cmake-module
+  - ros2-rmw
+  - ros2-ros-workspace
+  - ros2-rosidl-cli
+  - ros2-rosidl-generator-c
+  - ros2-rosidl-pycommon
+  - ros2-rosidl-runtime-c
+  - ros2-rosidl-runtime-cpp
+  - ros2-rosidl-typesupport-fastrtps-cpp
+  - ros2-rosidl-typesupport-interface
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - python_abi 3.12.* *_cp312
+  license: Apache-2.0
+  size: 53330
+  timestamp: 1791447104761
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-typesupport-fastrtps-cpp-3.6.4-np2py312hdd89193_25.conda
+  sha256: 6ccd5c13dbc6d98e0909e46112d11d113ea9ee49a124a627cd20c00b0da7a1bd
+  md5: 482d8347fcd41c056076592e4a5f8687
+  depends:
+  - python
+  - ros2-ament-cmake-ros
+  - ros2-ament-index-python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-fastcdr
+  - ros2-fastrtps-cmake-module
+  - ros2-rmw
+  - ros2-ros-workspace
+  - ros2-rosidl-cli
+  - ros2-rosidl-generator-c
+  - ros2-rosidl-generator-cpp
+  - ros2-rosidl-pycommon
+  - ros2-rosidl-runtime-c
+  - ros2-rosidl-runtime-cpp
+  - ros2-rosidl-typesupport-interface
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - numpy >=1.25,<3
+  - python_abi 3.12.* *_cp312
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  license: Apache-2.0
+  size: 54293
+  timestamp: 1791446080054
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-typesupport-interface-4.6.9-np2py312hdd89193_25.conda
+  sha256: 12f908ce7aec18890190cccb11dd03ab22199825780e8740ef11870285c4b837
+  md5: 424a99525e3d5bd7f24e0613cf2058c8
+  depends:
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - numpy >=1.25,<3
+  - python_abi 3.12.* *_cp312
+  license: Apache-2.0
+  size: 26692
+  timestamp: 1791438279167
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-typesupport-introspection-c-4.6.9-np2py312hdd89193_25.conda
+  sha256: e2e72c4403d403e70847b9cac8fcd201f156568438d74e871b6a5504fb512d0a
+  md5: f287f8f509ff72e014dcdb59261b525f
+  depends:
+  - python
+  - ros2-ament-cmake
+  - ros2-ament-index-python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - ros2-rosidl-cli
+  - ros2-rosidl-cmake
+  - ros2-rosidl-generator-c
+  - ros2-rosidl-parser
+  - ros2-rosidl-pycommon
+  - ros2-rosidl-runtime-c
+  - ros2-rosidl-typesupport-interface
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - python_abi 3.12.* *_cp312
+  - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  license: Apache-2.0
+  size: 48896
+  timestamp: 1791444552054
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rosidl-typesupport-introspection-cpp-4.6.9-np2py312hdd89193_25.conda
+  sha256: adf98e216e173f28731bedc067bf5aaea0a04427ec5376c117b2f13b25c9a0ea
+  md5: 8341aeaff3ab22f81013ae60f3aa2cad
+  depends:
+  - python
+  - ros2-ament-cmake
+  - ros2-ament-index-python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - ros2-rosidl-cli
+  - ros2-rosidl-cmake
+  - ros2-rosidl-generator-c
+  - ros2-rosidl-generator-cpp
+  - ros2-rosidl-parser
+  - ros2-rosidl-pycommon
+  - ros2-rosidl-runtime-c
+  - ros2-rosidl-runtime-cpp
+  - ros2-rosidl-typesupport-interface
+  - ros2-rosidl-typesupport-introspection-c
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - python_abi 3.12.* *_cp312
+  license: Apache-2.0
+  size: 49059
+  timestamp: 1791446276093
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rpyutils-0.4.2-np2py312hdd89193_25.conda
+  sha256: feb51724aff743c03e9c25080663f212eeac6741210a040ffff1f35618dae0e1
+  md5: 3d8299e36e0c551683f76cd49f0e1d3a
+  depends:
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - numpy >=1.25,<3
+  - python_abi 3.12.* *_cp312
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  license: Apache-2.0
+  size: 19968
+  timestamp: 1791432613829
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-rti-connext-dds-cmake-module-0.22.3-np2py312hdd89193_25.conda
+  sha256: d75faf3b204cb78f9b9418c2ba2f6eaa0bc6af82df9ad9bedf1aa07a5f05361d
+  md5: 3f86ca6524ea9350f03c2f2ca4d90515
+  depends:
+  - python
+  - ros2-ament-cmake
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - python_abi 3.12.* *_cp312
+  - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  license: Apache-2.0
+  size: 28976
+  timestamp: 1791438938565
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-service-msgs-2.0.4-np2py312hdd89193_25.conda
+  sha256: f529fac179097e99a18ab154de0ebd93067b923d1c8d85ad288c53e3f304ccb7
+  md5: 276a815bb604765cee357024c86689be
+  depends:
+  - python
+  - ros2-builtin-interfaces
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - ros2-rosidl-core-runtime
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - python_abi 3.12.* *_cp312
+  license: Apache-2.0
+  size: 88534
+  timestamp: 1791448302715
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-spdlog-vendor-1.6.2-np2py312hcd4b164_25.conda
+  sha256: 480cd10cbe7ae3664e7bd966371d3170e4018d3e079d704c3f9e0c59f1896639
+  md5: 9c27990dedad1826c817281479f22c7b
+  depends:
+  - fmt
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - spdlog
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - spdlog >=1.17.0,<1.18.0a0
+  - python_abi 3.12.* *_cp312
+  - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - fmt >=12.1.0,<12.2.0a0
+  license: Apache-2.0 OR MIT
+  size: 24763
+  timestamp: 1791439050933
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-std-msgs-5.3.8-np2py312hdd89193_25.conda
+  sha256: fbe5df9cd3aa6868a8d5c352d9517aef5620775b5f945220eb4d12122512c9f7
+  md5: 78dc330da20f29f168913d4b8bfad6ec
+  depends:
+  - python
+  - ros2-builtin-interfaces
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - ros2-rosidl-default-runtime
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - python_abi 3.12.* *_cp312
+  - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  license: Apache-2.0
+  size: 305025
+  timestamp: 1791452799371
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-tracetools-8.2.6-np2py312hdd89193_25.conda
+  sha256: 5be65ea45c2d5ff0116ba87b4c7891f15d78daab4a407a8989f6bc15ec0cab5e
+  md5: 844469bedda7e50e3989d448456efd65
+  depends:
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - python_abi 3.12.* *_cp312
+  license: Apache-2.0
+  size: 32292
+  timestamp: 1791440003474
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-type-description-interfaces-2.0.4-np2py312hdd89193_25.conda
+  sha256: 3f5cbbd96a416cf25fb277bda45f228128721f9ef932fa31cc12dd66470995f3
+  md5: e7d4c4f5511046a5a4a7739a4ede572c
+  depends:
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - ros2-rosidl-core-runtime
+  - ros2-service-msgs
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - numpy >=1.25,<3
+  - python_abi 3.12.* *_cp312
+  license: Apache-2.0
+  size: 224680
+  timestamp: 1791448508877
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-uncrustify-vendor-3.0.1-np2py312hdd89193_25.conda
+  sha256: 33ca26b2c0dfe4e27896d949c101bbd8fccadb34a02d52a86db011873a2b728c
+  md5: 74006a309881e4ce9c145c0b820f31dc
+  depends:
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - uncrustify
+  - uncrustify >=0.78
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - python_abi 3.12.* *_cp312
+  license: Apache-2.0 OR GPL-2.0-only
+  size: 20759
+  timestamp: 1791432413718
+- conda: https://conda.anaconda.org/robostack-jazzy/win-64/ros2-unique-identifier-msgs-2.5.1-np2py312hdd89193_25.conda
+  sha256: cd5a86c6519a5ebb66c33f97dc746476cddd0af0a1421cb45352e543bee9962e
+  md5: b06a2a04e4165915303430799bd87a1b
+  depends:
+  - python
+  - ros2-distro-mutex 0.19.* jazzy_*
+  - ros2-ros-workspace
+  - ros2-rosidl-core-runtime
+  - vc >=14.3,<15
+  - vc14_runtime >=14.44.35208
+  - ucrt >=10.0.20348.0
+  - numpy >=1.25,<3
+  - ros2-distro-mutex >=0.19.0,<0.20.0a0
+  - python_abi 3.12.* *_cp312
+  license: BSD-3-Clause
+  size: 81751
+  timestamp: 1791448238212

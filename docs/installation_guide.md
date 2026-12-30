@@ -63,7 +63,7 @@ ls /dev/ttyUSB* /dev/ttyACM* 2>/dev/null
 1. Pasang [Arduino IDE](https://www.arduino.cc/en/software/) di Windows atau Ubuntu. Jika mengunggah di Windows, lepaskan perangkat dari VM dahulu.
 2. File → Preferences → Additional Boards Manager URLs. Tambahkan `https://espressif.github.io/arduino-esp32/package_esp32_index.json`. Ikuti [panduan Espressif](https://docs.espressif.com/projects/arduino-esp32/en/latest/installing.html).
 3. Boards Manager → cari esp32 by Espressif Systems → Install. Pilih ESP32 Dev Module untuk DevKit klasik dan port yang baru muncul.
-4. Buka hardware/NurseCall/NurseCall.ino. Tekan Verify lalu Upload. Bila tertahan pada Connecting, tahan BOOT sampai proses penulisan dimulai lalu lepas. Setelah unggah, biarkan BOOT lepas dan tekan EN sekali bila perlu.
+4. Buka Hardware/NurseCall/NurseCall.ino. Tekan Verify lalu Upload. Bila tertahan pada Connecting, tahan BOOT sampai proses penulisan dimulai lalu lepas. Setelah unggah, biarkan BOOT lepas dan tekan EN sekali bila perlu.
 5. Buka Serial Monitor 115200 baud. Harapkan PING tiap detik. Tekan BOOT sekitar 3 detik dan lepaskan. Harapkan CALL: dengan angka sekitar 3000. Firmware menunggu sinyal stabil 30 ms untuk mengurangi pantulan kontak.
 6. Tutup Serial Monitor. Jika memakai VM, hubungkan kembali USB ke Ubuntu, cek port lagi. Jangan menahan BOOT saat reset atau membuka port karena board bisa masuk bootloader.
 
