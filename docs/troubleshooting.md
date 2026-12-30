@@ -19,8 +19,37 @@ Tabel ini hanya referensi diagnosis. Isi log terpisah berdasarkan kejadian nyata
 | GUI tidak terhubung | Gunakan browser di Ubuntu yang menjalankan monitor, cek terminal A dan alamat HTTP |
 | Grafik kosong | Pastikan kedua node aktif, ROS_DOMAIN_ID sama, pilih Nodes/Topics dan Refresh |
 
-## 2. Log pengerjaan kelompok
-### 2.1 Kendala aktual dan hasil uji ulang
-| Tanggal | Gejala nyata | Penyebab | Tindakan | Bukti uji ulang |
+## 2. Log Pengerjaan Kelompok
+
+### 2.1 Kendala Aktual dan Hasil Uji Ulang
+
+Selama proses pengerjaan proyek Smart Nurse Call System,
+kelompok tidak mengalami kendala teknis yang signifikan.
+Kendala utama yang ditemukan adalah ketidakstabilan
+koneksi jaringan internet selama proses pengerjaan.
+
+| No. | Kendala | Penyebab | Solusi | Status |
 |---|---|---|---|---|
-| [isi] | [isi] | [isi] | [isi] | [isi] |
+| 1 | Koneksi internet terputus secara berkala | Jaringan internet kurang stabil | Menghubungkan kembali jaringan internet dan melanjutkan pekerjaan setelah koneksi stabil | Teratasi |
+
+### 2.2 Upaya Penanganan
+
+Upaya yang dapat dilakukan untuk mengatasi kendala jaringan
+internet meliputi:
+
+- Memastikan koneksi internet dalam kondisi stabil.
+- Menghubungkan kembali jaringan ketika koneksi terputus.
+- Menggunakan jaringan alternatif apabila diperlukan.
+- Melanjutkan pengerjaan secara lokal ketika jaringan
+  internet tidak tersedia.
+
+### 2.3 Evaluasi Kendala
+
+Secara keseluruhan, proses pengerjaan proyek berjalan
+dengan baik. Kendala yang ditemukan bersifat minor dan
+berkaitan dengan konektivitas jaringan internet.
+
+Sistem dirancang menggunakan komunikasi USB Serial dan
+ROS 2 secara lokal, sehingga pengoperasian utama sistem
+tidak bergantung pada koneksi internet setelah seluruh
+perangkat lunak dan dependensi terpasang.
