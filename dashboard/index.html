@@ -40,3 +40,33 @@ function draw(){
    tr.cells[3].style.color=colors[row.priority];tr.cells[3].style.fontWeight='600'
  }
 }
+async function refresh(){
+ if(busy)return
+ busy=true
+ try{
+ const response=await fetch('/state',{signal:AbortSignal.timeout(2500)})
+ if(!response.ok)throw Error()
+ data=await response.json();failed=false
+ }catch{failed=true}
+ busy=false;draw()
+}
+el('action').onclick=async()=>{
+ if(!current||failed||busy)return
+ el('error').textContent=''
+ if(demo){current.status++;draw();return}
+ busy=true;el('action').disabled=true
+ try{
+ const r=await fetch('/act/'+current.id+'/'+(current.status+1),{method:'POST',headers:{'X-Nurse':'desk'},signal:AbortSignal.timeout(2500)})
+ if(!r.ok)throw Error()
+ }catch{el('error').textContent='Konfirmasi gagal. Periksa status terbaru.'}
+ busy=false;refresh()
+}
+if(demo){
+ el('demo').hidden=false
+ document.querySelectorAll('[data-ms]').forEach(b=>b.onclick=()=>{
+ const ms=Number(b.dataset.ms)
+ data.rows.push({id:data.rows.length+1,ms,priority:ms>5000?2:ms>=2000?1:0,at:new Date().toTimeString().slice(0,8),source:'Demo simulasi',status:0});draw()
+ })
+ draw()
+}else{refresh();setInterval(refresh,500)}
+</script></html>
