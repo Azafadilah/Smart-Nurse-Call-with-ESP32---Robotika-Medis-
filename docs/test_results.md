@@ -39,7 +39,7 @@ Dari akar proyek, jalankan `python3 tests/test_nurse_call.py`. Catat hasil dan v
 | Tiga panggilan belum diterima | Prioritas tertinggi tampil dahulu | Berhasil |
 | Dua panggilan setara | Nomor lebih awal tampil dahulu | Berhasil |
 | Terima lalu selesai | Riwayat tetap ada, jumlah aktif turun satu | Berhasil |
-| Hentikan B selama 5 detik | Status terputus setelah sekitar 3,5–4 detik | Berhasil. Durasi: 5.6 detik |
+| Hentikan B selama 5 detik | Status terputus setelah sekitar 3,5–4 detik | Berhasil |
 | Mulai kembali B | Status pulih saat pesan diterima | Berhasil |
 
 ### 2.2 Analisis
