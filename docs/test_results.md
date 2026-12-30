@@ -2,9 +2,28 @@
 
 [Kembali ke halaman utama](../README.md)
 
-## 1. Kondisi pengujian
-### 1.1 Perangkat dan lingkungan
-[Tanggal, tipe board, port, versi Ubuntu dan ROS 2]
+## 1. Kondisi Pengujian
+### 1.1 Perangkat dan Lingkungan Pengujian
+Pengujian Smart Nurse Call System dilakukan menggunakan
+perangkat keras dan perangkat lunak dengan spesifikasi
+sebagai berikut.
+
+| Parameter | Spesifikasi |
+|---|---|
+| Tanggal Pengujian | 29 Desember 2026 |
+| Mikrokontroler | ESP32 DevKit V1 |
+| Input Device | Tombol BOOT (GPIO 0) |
+| Output Device | Dashboard Monitoring |
+| Sistem Operasi | Ubuntu 24.04 LTS |
+| Framework | ROS 2 Jazzy |
+| Bahasa Pemrograman | Python dan C++ |
+| Software Pemrograman | Arduino IDE |
+| Komunikasi Data | USB Serial |
+| Serial Port | /dev/ttyUSB0 |
+| Baud Rate | 115200 bps |
+| Antarmuka Dashboard | HTML, CSS, JavaScript |
+| Browser | Google Chrome |
+| Metode Pengujian | Functional Testing |
 ### 1.2 Uji otomatis
 Dari akar proyek, jalankan `python3 tests/test_nurse_call.py`. Catat hasil dan versi Python. Uji ini memeriksa logika serta HTTP lokal, tanpa perangkat fisik.
 
