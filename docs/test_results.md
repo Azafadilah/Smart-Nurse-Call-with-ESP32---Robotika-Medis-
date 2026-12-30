@@ -44,7 +44,6 @@ Pengujian dilakukan melalui Microsoft Edge dan server HTTP lokal Smart Nurse Cal
 | Hentikan pesan sementara | Jeda pesan 5,599 detik. Indikator berubah menjadi terputus setelah 3,941 detik. | [08](../images/08-putus.png) |
 | Kirim pesan kembali | Indikator kembali terhubung setelah 0,347 detik. Jumlah aktif tetap 3 dari 4. | [09](../images/09-pulih.png) |
 
-[Log status dan waktu pengujian](log-dashboard.txt)
 
 ## 2.2 Analisis hasil pengujian
 
