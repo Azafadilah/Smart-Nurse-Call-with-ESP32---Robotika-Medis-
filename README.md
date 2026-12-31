@@ -59,5 +59,3 @@ Di Windows, jalankan.py memanggil fungsi utama sensor dan monitor langsung dari 
 - **Daftar COM kosong** — Cek Device Manager, kabel data, dan driver USB sesuai board. Untuk simulasi cukup gunakan MULAI.bat.
 
 [Hasil verifikasi dan batas pengujian](docs/verifikasi.md) · [Panduan tim untuk Ubuntu](docs/installation_guide.md)
-
-Prototipe pendidikan. Gunakan data simulasi. Sistem ini belum divalidasi untuk pelayanan pasien.
