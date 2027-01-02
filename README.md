@@ -7,7 +7,7 @@
 3. Tunggu browser membuka [dashboard lokal](http://127.0.0.1:8765/). Jika browser tidak terbuka, buka tautannya secara manual setelah alamat muncul di terminal. Indikator yang diharapkan adalah **Simulasi ROS terhubung**.
 4. Biarkan jendela terminal terbuka. Tekan **Enter di terminal** untuk menghentikan kedua node. Riwayat akan hilang saat monitor berhenti.
 
-Bagikan ZIP asli ke laptop lain dan ulangi langkah tersebut. Folder .pixi yang sudah terpasang bergantung pada lokasi instalasi. Untuk penggunaan berikutnya di laptop yang sama, klik MULAI.bat lagi. Simulasi tidak memerlukan ESP32, instalasi Python global, Ubuntu, atau Docker.
+Bagikan ZIP asli ke laptop lain dan ulangi langkah percobaan tersebut. Folder .pixi yang sudah terpasang bergantung pada lokasi instalasi. Untuk penggunaan berikutnya di laptop yang sama, klik MULAI.bat lagi. Simulasi tidak memerlukan ESP32, instalasi Python global, Ubuntu, atau Docker.
 
 ## Menjalankan demonstrasi
 
